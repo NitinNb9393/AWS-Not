@@ -3,21 +3,15 @@ AWS (Amazon Web Services)
 ******************************************************************************************************************************
 What is EC2?
 EC2
-
-
 * EC2 stands for Elastic Compute Cloud.  
 * EC2 is a service in AWS that allows us to create Windows or Linux servers/instances.  
 * With the help of the EC2 service, we can scale up or scale down instances.  
-* EC2 is a region-specific service, meaning if we create instances in the Mumbai region, we cannot see those instances in another region, and vice versa.
-
+* EC2 is a region-specific service, meaning if we create instances in the Mumbai region, we cannot see those instances in another          region, and vice versa.
 
 Steps to create a new instance in EC2
-
-
 1. Name and Tags
 * Tags are essentially labels for the instance. 
 * We can give any tag/name to the instance.
-
 
 2. Select AMI
 * AMI stands for Amazon Machine Image, which is essentially a predefined template. In this step, you can select the operating system (OS) like Windows, Linux, or macOS.  
