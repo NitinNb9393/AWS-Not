@@ -1,0 +1,3537 @@
+
+Operating System
+
+What is an Operating System (OS)?
+An Operating System (OS) is system software that acts as an interface between the user and the computer hardware.
+
+GUI - Graphical user interface
+CLI - command line interface
+
+Simple Definition: An Operating System controls and manages computer resources such as:
+
+CPU
+Memory (RAM)
+Storage
+Input/Output devices
+
+It allows users and applications to use the computer easily and efficiently.
+
+Examples of Operating Systems
+
+Windows
+Linux
+macOS
+Android
+iOS
+
+Main Functions of an Operating System
+
+1. Process Management
+Manages running programs and allocates CPU time.
+
+2. Memory Management
+Controls and manages RAM usage.
+
+3. File System Management
+Manages files and folders on storage devices.
+
+4. Device Management
+Controls hardware devices such as:
+
+Keyboard
+Mouse
+Printer
+
+5. Security
+Provides:
+User authentication
+Access control
+
+6. User Interface
+Provides two types of interfaces:
+
+CLI (Command Line Interface)
+GUI (Graphical User Interface)
+
+In Short: Without an Operating System, a computer cannot function.
+
+Linux Architecture
+1. Hardware Layer
+Physical components of computer:
+CPU
+
+
+RAM
+
+
+Hard Disk
+
+
+Keyboard
+
+
+Network Card
+
+
+2. Kernel Layer
+The kernel is the heart of Linux OS. It directly communicates with hardware.
+Functions:
+Process management
+
+
+Memory management
+
+
+Device management
+
+
+File system management
+
+
+Security
+
+
+3. Shell Layer
+Shell acts as an interface between user and kernel.
+4. Application Layer
+Software used by users:
+Firefox
+
+
+VLC
+
+
+VS Code
+
+
+MySQL
+
+
+Simple Flow
+User →Application→ Shell → Kernel → Hardware
+Interview Answer
+Linux architecture is divided into layers such as Hardware, Kernel, Shell, and Applications. Kernel manages system resources and acts as a bridge between software and hardware.
+
+
+
+
+
+
+
+Types of Machines
+
+1. Desktop Machine
+A desktop machine is a computer designed for individual users to perform daily personal or office tasks.
+Purpose:
+Personal work
+Office work
+
+2. Server Machine - hosting
+A server machine is a computer designed to provide services to multiple users or computers over a network.
+Purpose:
+Serve data
+Host applications
+Share resources
+
+
+Development of Operating System
+
+The development of operating systems is based on the number of users and tasks they support.
+
+Single User, Single Tasking OS
+Features:
+Supports only one user
+Can run only one task at a time
+No multitasking
+
+One User ➝ One Program ➝ At One Time
+
+Single User, Multitasking OS
+Features:
+Supports one user
+Can run multiple tasks at the same time
+Multitasking is supported
+
+One User ➝ Multiple Programs ➝ At Same Time
+
+Multi-User OS
+Features:
+Supports multiple users
+Multiple users can access the system at the same time
+Each user gets a separate working environment
+
+Multiple Users ➝ Multiple Programs ➝ At Same Time
+
+
+
+
+UNIX History (Short Notes)
+
+* 1964 – Bell Labs, MIT, and GE started the Multics मल्टिक्स (Multiplexed Information and Computing Service) project.
+* 1969 – Ken Thompson developed UNICS (Uniplexed युनिप्लेक्सड Information and Computing Service) at Bell Labs after leaving the Multics मल्टिक्स project.
+* 1970 – UNICS was renamed UNIX.
+* 1972 – Dennis Ritchie developed the C programming language.
+* 1973 – UNIX was rewritten in C by Dennis Ritchie and Ken Thompson, making it portable and easier to use on different computers.
+UNIX-V6 -IBN		1975
+	   -Sun solaris
+	   -Mac-OS
+	   -HP-ux
+	   -Linux 	-Linus torvalds 1991
+
+Important Points
+
+* 1964 → Multics Project started.
+* 1969 → Ken Thompson created UNICS.
+* 1970 → UNICS became UNIX.
+* 1972 → Dennis Ritchie developed the C language.
+* 1973 → UNIX rewritten in C.
+
+Exam Question
+
+Who developed UNIX?
+
+Answer: Ken Thompson and Dennis Ritchie.
+
+अँड्र्यू एस. टेनेनबॉम (Andrew S. Tanenbaum)
+
+Andrew S. Tanenbaum
+
+Andrew S. Tanenbaum is a computer scientist and professor who developed MINIX, a Unix-like operating system.
+
+Important Contributions
+
+* Developed MINIX in 1987.
+* MINIX was created for teaching Operating System concepts to students.
+* It is a small and educational Unix-like operating system.
+* Linus Torvalds used MINIX and was inspired by it to create Linux.
+
+Timeline
+
+* 1987 → Andrew S. Tanenbaum developed MINIX.
+* 1991 → Linus Torvalds developed Linux.
+
+Exam Questions
+
+Q1. Who developed MINIX?
+Answer: Andrew S. Tanenbaum
+
+Q2. What is MINIX?
+Answer: MINIX is a Unix-like operating system developed for educational purposes.
+
+Q3. Which operating system inspired Linus Torvalds to create Linux?
+Answer: MINIX
+
+Short Note
+
+Andrew S. Tanenbaum → MINIX (1987) → Inspired Linus Torvalds → Linux (1991).
+
+
+GNU Project (1983)
+
+* 1983 – Richard Stallman रिचर्ड स्टॉलमन started the GNU Project.
+* The goal of GNU was to create a Free and Open-Source Operating System.
+* GNU stands for “GNU’s Not Unix” (a recursive acronym).
+* The GNU Project developed many important tools, including:
+    * GNU Compiler Collection (GCC)
+    * GNU Bash Shell
+    * GNU Core Utilities
+
+Timeline
+
+* 1983 → Richard Stallman started the GNU Project.
+* 1985 → Richard Stallman founded the Free Software Foundation (FSF).
+* 1991 → Linus Torvalds developed the Linux kernel.
+* GNU tools + Linux Kernel = GNU/Linux Operating System
+
+Exam Questions
+
+Q1. Who started the GNU Project?
+Answer: Richard Stallman
+
+Q2. In which year was the GNU Project started?
+Answer: 1983
+
+Q3. What does GNU stand for?
+Answer: GNU’s Not Unix
+
+Short Note
+
+1983 → Richard Stallman → GNU Project → Free Software Movement → GNU/Linux.
+Basics & History of Linux
+Basics of Linux
+Linux is a Kernel, not a complete Operating System.
+Linux is UNIX-like, but it is not derived from UNIX source code.
+It was developed independently by Linus Torvalds in 1991.
+A Linux Distribution consists of:
+Linux Kernel
+System Utilities
+Package Manager
+Applications
+Together, these components create a complete Operating System.
+
+History of Linux
+Linux was created by Linus Torvalds in 1991.
+It was inspired by UNIX principles.
+Linux is released under the GNU General Public License (GPL).
+Today Linux is widely used in Servers, Cloud Computing, Mobile Devices (Android), Supercomputers, and Embedded Systems.
+
+Features of Linux
+Open Source
+Source code is freely available for use and modification.
+Secure
+Strong user permissions and security mechanisms.
+Multiuser
+Multiple users can access the system  simultaneously ( एकाच वेळी).
+Multitasking
+Multiple programs can run at the same time.
+Lightweight
+Requires fewer system resources compared to many operating systems.
+Portable
+Can run on different hardware platforms.
+Stable and Reliable
+Known for long uptime and system stability.
+Centralized Package Management
+Software installation, updates, and removal are managed through package managers.
+Strong Networking Support
+Excellent support for networking and server environments.
+Multiple Distributions Available
+Examples: Ubuntu, Debian, Fedora, Red Hat Enterprise Linux, CentOS, Rocky Linux.
+
+What is a Linux Distribution?
+A Linux Distribution (Distro) is a complete Operating System built using the Linux Kernel, along with system utilities, libraries, package managers, and applications.
+Simple Explanation
+Linux Kernel = Core part of the Operating System
+Linux Distribution = Linux Kernel + Software Tools + Applications
+Common Linux Distributions
+Ubuntu
+Debian
+Fedora
+Red Hat Enterprise Linux (RHEL)
+Rocky Linux
+AlmaLinux
+CentOS Stream
+Linux Mint
+openSUSE
+
+Interview Question
+Q. What is Linux?
+Answer:
+ Linux is an open-source, UNIX-like kernel developed by Linus Torvalds in 1991. It is known for its security, stability, flexibility, and performance. A complete Linux Operating System is called a Linux Distribution, which includes the Linux Kernel, system utilities, package manager, and applications.
+ Linus+UNIX =Linux 1991
+One-Line Answer
+Linux is an open-source, UNIX-like kernel developed by Linus Torvalds in 1991. ✅
+Windows Operating System
+Windows is a Graphical User Interface (GUI) based operating system.
+It is developed and maintained by Microsoft.
+The first version, Windows 1.0, was released on November 20, 1985.
+Windows is user-friendly and widely used across the world.
+It is commonly used on desktops, laptops, and enterprise environments.
+
+Linux Operating System
+Linux is an open-source operating system.
+It was created by Linus Torvalds and first released on September 17, 1991.
+Linux is known for its security, stability, and flexibility.
+Users can freely use, modify, and distribute Linux.
+It is widely used in servers, cloud computing, embedded systems, and DevOps environments.
+____________________________________________________________________________________
+
+UNIX Operating System
+UNIX is a multiuser and multitasking operating system.
+It was originally developed at Bell Labs by Ken Thompson, Dennis Ritchie, and their team.
+The first version of UNIX was released in 1969.
+UNIX is known for its stability, security, and reliability.
+It is widely used in servers, workstations, and enterprise environments.
+
+
+No.
+Windows Operating System
+
+
+Linux Operating System
+1
+Windows is not an open source operating system.
+
+
+Linux is an open source operating system.
+2
+Windows operating systems are costly.
+
+
+Linux operating system is free of cost.
+3
+Windows provides less security then Linux 
+
+
+Linux provides more security then windows  
+4
+Windows is known to be slow and slow over time.
+
+
+Linux runs faster then windows along with a modern desktop environment.
+5
+Windows file system is case insensitive.
+
+
+Linux file system is case sensitive. 
+6
+Windows micro kernel is used.
+
+
+In linux, a monolithic kernel is used.
+7
+May become slower over time due to background services and software  installation.
+
+
+Lightweight and generally faster, 
+8
+Windows comes with simple and rich GUI options, so it is user friendly and easy to use.
+
+
+Linux comes with hard to user its command line interface 
+9
+There are 4 type of user account 
+1 Administrator
+2 standard 
+3 child 
+4 Guest 
+
+
+There are 3 types of user account 
+1 regular 
+2 root
+3 service account 
+10
+Proprietary based 
+
+
+community based 
+11
+Windows is distributed under a proprietary software
+
+
+Linux  is distributed under the GPL (GNU General public license)
+12
+80% desktops use windows 
+
+
+90% of servers use Linux.
+13
+Non-portable 
+
+
+Portable 
+14
+Types of windows file system 
+FAT, NTFS etc.
+
+
+Types of linux file system ext2 ext3 ext4 xfs
+15
+Administrator user has all administrative privileges of computers
+
+
+Root user is the super user and has all administrative privileges 
+16
+
+
+
+
+
+
+
+
+
+
+Virtualization
+Definition:
+ Virtualization is the process of creating a virtual version of a computer system, allowing one physical machine to run multiple Virtual Machines (VMs).
+ Each VM works like a separate computer.
+Example:
+Physical Machine
+ → Hardware
+ → Windows OS
+ → Virtualization Software
+ → Linux / Other OS
+
+How It Works?
+Using virtualization, we can run multiple operating systems on a single computer.
+For this, we use a Hypervisor.
+
+Hypervisor
+Definition:
+ A Hypervisor is software that creates and manages Virtual Machines (VMs).
+Work:
+ It shares hardware resources like CPU, RAM, and Storage between multiple VMs.
+Examples:
+Oracle VM VirtualBox
+VMware
+Hyper-V
+
+How Hypervisor Works?
+Physical Computer
+ (20GB RAM, 100GB HDD)
+ ↓
+ Hypervisor
+ ↓
+ VM 1 → Linux (4GB RAM, 10GB HDD)
+ VM 2 → macOS (6GB RAM, 20GB HDD)
+Points:
+Shares hardware resources
+Each VM gets separate CPU, RAM, Storage
+VMs are fully isolated (independent)
+
+Benefits of VM
+✅ No need for extra hardware
+ ✅ No risk to the main operating system
+ ✅ Easy testing on different operating systems
+ ✅ Multiple OS can run on one machine
+
+Short Exam Definition:
+ Virtualization is a technology that allows multiple operating systems to run on a single physical machine using a hypervisor.
+
+commands-
+
+[root@vbox~]# - Prompt
+
+root		- user_name
+@vbox	- host_name or machine_name
+~		- Tilt (show present working directory (folder)
+#		- root_user
+
+[root@vbox~]#su - local_name
+
+[local_user@vbox~]$
+
+local_user	- user_name
+@vbox    		- host_name or machine_name
+~	   	     - Tilt (show present working directory (folder)
+$	   	     - local_user
+
+
+su	- switch user
+pwd	- present working directory
+mkdir	- make director
+ls	- list
+ll	- long list
+cd	- change directory
+cd ..	- One step back to previous directory
+ls -ltr - it show long list
+rmdir	- remove empty directors
+rm -rvf 
+	   rm =remove
+	   r  =recursive (deletes folders and all files)
+        v  =verbose   (shows details of what is being deleted)
+        f  =force     (deletes without asking for confirmation)
+rm -rvf - used to delete file or directory
+ctrl+l	- it clear screen but not clear background data
+clear	- it clear all background screen
+touch 	- make file
+cp	- copy
+mv	- move or rename
+Who 	- displays current logged in users with details.
+Cal	- it displays the current month of the calendar.
+Cal <year> - it displays a specified year calendar.
+Cal -3 	  -    it displays the previous , current and next month calendar in current year.
+Date 	         	- it shows current date and time
+Date -s 	- it sets time and date “DD MM YYYY HH:MM:SS”
+Reboot 	-to restart the system.
+Power off	-to power off the system
+Shutdown	-it shut down the system after 1 min
+Shutdown -c - it cancel down the system
+Shutdown -h <min> - it shut down the system after 10 min 
+du -sh 	- it shows file size
+df -h 		- it shows storage
+hostname	- set hostname temporary
+bash		- refresh or update.
+lscpu		- shows CPU  related information
+man 		- shows manual of mentioned command 
+Dmidecode - only root user can use ( hardware information)
+Uname 	- shows OS name 
+Uname  -a	- shows all system information
+Uname  -r	- kernel release version 
+uname -s 	- kernel name
+uname -v      - kernel version
+uname -n 	- network hostname
+which	<command> - to know path of command file
+History	- shows user command related history.
+logout / exit / ctrl+d - logout from current login user
+
+Directory creation
+
+Directory creation in Linux means creating a new folder (directory) in the Linux Operating system.
+
+mkdir folder_name
+
+This command creates a new directory named project.
+Meaning 
+
+Mk -make
+dir - directory
+
+mkdir file_name  			creates a single file.
+mkdir linux{1..100}			creates 100 directories linux1 to linux100
+mkdir “maharashtra bank”	creates a single directory with space in the name
+mkdir -p shree/sanket/nitin 	creates multiple nested directories.
+					User = parent directory
+shree/sanket/nitin			child directory
+-p = creates parent + child directories if they do not exist
+
+
+
+File creation
+
+File creation in Linux means creating a new file using commands like touch , cat or editors(vim) like nano.
+
+In Linux, a file stores data, while a directory stores files and other directories.
+
+Why are files used in linux ?
+Files in linux are used to store , organize , manage and share data.
+1 store information -used to save text,notes and data
+2 program file 	 -scripts , code  are stored in files
+3 configuration purpose - system settings are stored in configuration file
+4 save logs 		- system activity and error records are saved in a log file.
+5 data transfer 	- files can be shared from one system to another.
+
+Working with files (touch)
+
+1- When you use the touch command , an empty file is created.
+2- touch command is used to create multiple files at the same time in linux 
+
+touch files 						- creates a single file.
+touch harshada ashok prashant sagar	- creates four different files
+touch batch{1..10}					- creates 1- files batch1 to batch15
+touch “mentore pune”				- creates a single file with space in the name.
+
+Cat command helps user read file content on screen, create new files , and merge multiple files into one file
+
+Cat - command 
+Used for handling text files in Linux.
+
+[root@vbox~]#cat file_name -helps user read file content on screen
+
+REDIRECTORS-Redirectors are used to save terminal output into a file. Output generated from any command can be transferred into an existing file if it does not exist a new file will be created automatically.
+
+1 single Redirectors (>) used to save output and overwrite old data. If new data is added, previous content will be deleted.
+
+Old data overwritten by new data.
+
+2 Double Redirectors (>>)  used to save output and append data. Old data + new data both remain in file.
+
+New data appended.
+
+3 Error Redirectors (2>) used to save only errors into file old error data overwritten.
+4 Error Append Redirectors (2>>) used to save only errors and append data.
+5 Output + Error Redirectors (&>) used to save both output and error into file. Old data will be overwritten. 
+
+6 Output + error Append (&>>) output to save both output and error and append data 
+
+
+EDITORS- vim, neno 
+An editor is a computer program used to create,open,edit, and modify files/ documents.
+
+Editors mainly have 4 modes:
+
+1 Insert mode - used to type/write text.
+2 Visual mode - used to select text.
+3 command mode - used for navigation copy , delete , mv , cp , paste , etc…….
+4 Execution mode - used to save , quit , search , run , and commands.
+Esc— run for any mode.
+
+Vim Editor -
+Vim = vi improved.
+Vi    = visual editor
+
+It is a powerful text editor used in linux terminal to create and edit files.
+
+1 Insert mode - used to type/write text.
+
+Command    meaning
+
+i  		insert before cursor
+I 		insert at beginning of line
+a  		inset after cursor
+A 		inset at end of line
+o	 	New line below
+O 		New lina above
+r 		Replace one character.
+R 		Replace multiple characters.	
+
+
+
+2 execution mode following are the command user-
+
+To execute any vim program first you always need to input Esc  then apply the command which you want to run.
+
+q 	quit without saving 
+q!	quit without saving forcefully
+w	save and stay in the file
+wq 	save and quit
+wq!  	save and quit forcefully 
+Or 
+:x! 
+/ word Highlights word
+set nu set line number temporarily 
+
+3 Command mode following are the commands used-
+
+dd 		delete current line
+n dd 		delete number of line from where the cursor is present 
+dw 		delete current word
+n dw 		delete word of selected line number 
+yy 		copy current line 
+n yy		copy number of line from where the cursor in present
+yw      		copy word
+n yw		copy number of word
+cc 		cut the current line and inset mode is activated.
+n cc		cut number of line form where the cursor in present
+p  		to paste the cut data
+s  		deleted single character  and activate insert mode
+S 		complete one line is deleted and activate insert mode
+u  		undo
+h		cursor goes on left side
+l		cursor goes on right side
+k 		cursor goes on upward 
+j 		cursor goes on downward
+gg		cursor goes at the top of the program line 
+G		cursor goes end of the program line
+
+4 visual mode following are the commands used-
+
+v  		copies character to character data
+V		copies line to line data
+y		used for copy selected data 
+c	  	used for cut the selected data
+d		used for delete the data
+p	 	used to paste the selected data.
+
+
+Read operation in vim and terminal-
+
+1 Cat file_name
+
+It is used to read the data of existing file in terminal 
+
+2 less file_name
+
+It shows data from starting.
+Space- page by page data is shown.
+Enter - line by line data is shown.
+b        - previous page is shown.
+
+3 more file_name
+It shows data from starting.
+Space- page by page data is shown.
+Enter - line by line data is shown.
+The previous page does not work.
+Shows data in percentage.
+
+4 head file_name
+It shows the first 10 lines of the existing file on terminal.
+
+Ex. head -5 file_name
+It will show the starting first 5 lines of the existing file on terminal.
+
+5 tail file_name
+
+It will show last 10 lines of existing file on terminal 
+Ex. tail -5 file_name 
+It will show the last 5 lines of the existing file on the terminal.
+
+
+Directory structure 
+
+1 root - Home directory of root (admin) user.
+/root   - admin’s personal folder.
+
+2 Home - personal directory for normal users.
+Ex /home/user_name
+Stores documents , downloads , etc…..
+
+3 bin (binary) - Contains basic user commands required for system operation
+Ex ls   - shows list
+     Cp - copy
+     Mv - move
+
+These commands are available even in minimal system mode.
+
+4 sbin (system binary) - contains system admin commands 
+
+Reboot 
+Fdisk 
+Dmidecode
+
+Mostly used by root users.
+
+5. Proc - process directory 
+
+Live system information 
+
+CPU details 
+Memory (RAM) usage 
+Running processes
+
+6 var - variable data file
+
+Var stores data that keeps changing continuously
+Most used by system services applications and log 
+
+/var - daily activity data of the system.
+Logs
+Cache 
+Mail
+Databases
+
+Used for:
+Troubleshooting
+Checking errors
+
+7 boot 
+
+Contains files required to boot(start) the system.
+
+Kernel 
+Bootloader
+
+The system cannot start without a boot process.
+
+8 /tmp - temporary files
+Stores temporary files 
+Automatically deleted after reboot.
+
+9 dev (Devices)
+All hardware devices are treated as files 
+
+10 etc - editable text configuration 
+
+Contains system configuration files 
+
+/etc/passwd - user info
+/etc/hostname - system name
+
+Vary important  for system admin
+
+11 - 12  lib and lib64
+
+Contains libraries (support files) needed by programs
+
+13 /mnt - mount files
+
+Used to manually mount external storage.
+
+14 /media
+
+Used for automatic mounting of devices 
+
+USB,CD 
+
+15 Opt stands for optional 
+
+Used for third-party / optional software
+> custom installed apps
+
+16 sys - system file
+
+It stores system file related information
+Services files : kernel , dev , block
+Hardware related information
+
+17 srv - stand for service 
+Contains server specific related data.
+HTTPD , HTTPS ,CVS related data.
+
+18 usr -
+Contains user programs and application 
+
+usr/bin/ - user commands
+usr/lib/  - libraries
+usr/local - custom installs
+
+
+User and group management 
+
+In Linux, User Management means managing users and groups and controlling their access to the system.
+
+Definition:
+
+User management in Linux is the process of creating, modifying, and deleting users and groups, and assigning permissions to ensure system security and proper access control.
+
+In Linux, there are three types of users:
+
+1️⃣
+Root User (super user)
+The system administrator
+Has full access and all permissions
+User ID (UID) = 0
+Can modify system settings and files
+
+2️⃣
+System User
+Used by system services and processes
+Not meant for human login
+UID usually ranges from 1–999
+Runs background services
+Examples: daemon, apache, mysql
+
+3️⃣
+Normal User
+Regular human users
+Has limited permissions
+UID starts from 1000 and 65000+above
+Used for daily tasks
+
+Interview short answer: There are three types of users in Linux: Root user, System user, and Normal user.
+
+What Happens When a User is Created?
+When a new user is added, the following things are created/affected:
+UID & GID
+
+
+Unique User ID and Group ID are assigned
+
+
+Home Directory
+
+
+Example: /home/username
+
+
+Skeleton Files
+
+
+Default files copied from /etc/skel
+
+
+/etc/passwd
+
+
+Stores user account information
+
+
+/etc/group
+
+
+Stores group information
+
+
+/etc/shadow
+
+
+Stores encrypted password details
+
+
+/etc/gshadow
+
+
+Stores secure group information
+
+
+/var/mail
+
+
+Stores user mail data
+/etc/passwd –
+1. Username
+2. :x: - link password from shadow file / Encrypted password
+3. 1000: - UID
+4. 1000: - GID
+5. :comment: - used to add comment
+6. /home/linux – home directory
+7. /bin/bash – login shell
+
+Useradd saurabh
+saurabh : X : 1003 : 1003 :   : /home/saurabh:/bin/bash
+
+User_name : password : UID : GID : command : home directory : logion shell
+
+Passwd user_name - to password for user
+
+useradd userdel & usermod commands –
+-u – command for UID
+-g – command for GID
+-c – comment
+-d – different home directory
+-s – change login shell
+-r – delete all data
+-L – lock user
+-U – unlock user
+
+
+How to manage a user login details by root user –
+/etc/shadow  password  9 fields
+cat /etc/shadow
+1. Username
+2. Encrypted password (X)
+3. Last password change (-d) –
+It shows julian format password from date 1 jan 1970 till current day date in numbering format.
+4. Minimum days (-m) –
+It sets a particular date till that date a user will not be able to change password.
+5. Maximum days (-M) –
+The days in which the user can change the password.
+6. Warning days (-W) –
+It sets warning days & the message is shown to the user till date of expiry.
+7. Inactive days (-I) –
+After the expiry date of the account, inactive days are set, till that day the user can login.
+8. Expired (-E) –
+Account gets expired totally & user will need to contact admin to unlock the account.
+9. Future used –
+
+
+Group management in linux 
+
+Group management in linux means managing group of user and controlling their access and permissions in the system
+
+Groupadd 
+/etc/group –
+1. groupname
+2. Encrypted password link in gshadow file
+3. GID
+4. No. of users
+
+Commands used in group –
+-a – to add single user in a group
+-d – to delete a single user from a group
+-r – to remove password
+-A – to add admin to group
+-M – to add multiple users at a time
+
+1. groupadd -g GID username –
+Used to add a new user with assigned GID.
+2. gpasswd -a username groupname –
+Used to add a single user in the group.
+3. gpasswd -M user1,user2,user3 groupname –
+Used to add multiple users at a time in a group, but it will remove the existing users which are
+present already in the group.
+4. gpasswd -r username groupname –
+Used to remove the password of a particular user in the group.
+5. gpasswd -d username groupname –
+Used to delete a single user from a group.
+6. gpasswd -A username groupname –
+Used to add Admin to a group. Admin name is only shown in gshadow file.
+7. gpasswd -A admin1,admin2 groupname –
+Used to add multiple admins to a particular group.
+8. gpasswd -A ‘’ groupname –
+Used to remove all admins which are present in the particular group.
+9. gpasswd -A ‘user’ groupname –
+Used to set only the user as admin in a particular group & other admins will get removed.
+Used to set password to the group.11. usermod -aG groupname username –
+Used to add member in a group
+12. groupmod -p newpassword groupname –
+Used to set new password to group.
+13. groupmod -n newgroupname groupname –
+Used to change the existing groupname as a new one.
+14. groupmod -g GID groupname –
+Used to change the GID of existing groups.
+15. groupdel groupname –
+Used to delete a group.
+/etc/gshadow –
+1. groupname
+2. Encrypted password
+3. Admin user names 
+4. No. of members
+
+Linux User and Group Password Management (pwconv, pwunconv, grpconv, grpunconv Commands)
+
+Command Function
+pwconv Enable Shadow Password
+pwunconv Disable Shadow Password
+grpconv Enable Shadow Group
+grpunconv Disable Shadow Group
+
+Linux File Types and File Permissions
+Linux File Permissions
+Linux File Permissions is a security mechanism used to control access to files and directories by defining which users can Read, Write, and Execute them.
+
+What are Permissions in Linux?
+Permissions in Linux are rules that control what actions a user can perform on a file or directory.
+There are three main types of permissions:
+Read (r): Allows a user to read the contents of a file.
+Write (w): Allows a user to modify or write data to a file.
+Execute (x): Allows a user to execute a file or access a directory.
+In simple words: Linux permissions determine who can read, write, or execute files and directories.
+In Linux, there are mainly 7 types of files:
+User define files
+1 regular file (-)
+2 directory file (d)
+3 symbolic file (l) - hardlink and softlink
+System define files
+4 character files (c)
+5 block device file (b)
+6 socket files (s)
+7pipe files (p) 
+Touch file
+- rw- r– r– 1 root root 0 30 june 20:20 terminal
+-	denotes file or directory / file type
+rw-	root owner permissions.
+r–	group owner permissions.
+r–	local owner permissions.
+1	link count.
+root owner / who has created files.
+root group owner
+0	file_size
+Date_time
+File	file_name
+User define files-
+Regular File (-)
+ Normal files such as text files, images, videos, documents, etc.
+ Example: notes.txt. 
+  Touch file
+Rw- r– r– 1 root root 0 date_time file_name
+
+Directory File (d)
+ A folder is called a directory in Linux.
+ Example: /home/use
+d rwx r-x r-x 2 root root 6 date_name directory_name
+
+Symbolic Link File (l)
+ A shortcut or link to another file.
+ Link file are of two type- hard_link
+			Soft_link
+Difference between hard link and soft link -
+hardlink
+Command - [ ln sourcefile_name link_name ]
+It is the mirror copy of the original file
+It is denoted with a regular file(-)symbol.
+It copies the previous file.
+Link count of file increases by 1.
+Inode (ls -i file_name) numbers are the same.
+Can not create a hard link to any directory.
+
+Softlink
+Command - 
+[ Ln -s source_file link_name ]
+It is similar to the file shortcut in windows.
+It contains the path of the original file and not content.
+Here only the path is created.
+Inode (ls -i) numbers are different 
+Initial link count for soft copy is 1
+Link count does not increase.
+It is denoted with a link file (l) symbol.
+You can create a soft link of the directory.
+
+System define files-
+Character Device File (c)
+ Devices that handle data character by character.
+ Example: keyboard, mouse
+
+Block Device File (b)
+ Devices that store and transfer data in blocks.
+ Example: hard disk, USB drive
+
+Socket File (s)
+ Used for communication between processes.
+
+Pipe File (p)
+ Used for data transfer between two processes.
+
+To change root owner as local user-
+Chown local_user file_name
+Chown shrikant better
+d rwx r-x r-x 2 shrikant root size date_time file_name
+To change group owner as local group-
+chgrp group_name file_name
+chgrp  cloud better
+Group_permission r-x 
+How to give permissions to user- (r w x) 
+r - read
+w - write
+X - execute
+Commands used in that permissions-
+r - cat,less,more,tail,head
+w - touch mkdir create edit delete
+X - execute ,cd , command
+Symbols used to give permissions- 
+       - add permissions
+(minus) -     -remove permissions-
+       =          -assign permissions-
+Symbols for user-
+u	- root permissions
+g	- group permissions
+o	-other permissions
+
+R - 4
+W -2
+X -1
+— — —
+User_permission rwx ; group_permission r-x ;other permission
+Note - files does not have execute permissions-
+Directory 777 (rwx rwx rwx) to give all permissions to ugo.
+Files 666 (rw- rw- rw-) to give all permissions to ugo.
+
+Umask (User File Creation Mode Mask)
+Umask is a Linux value that defines the default permissions for newly created files and directories.
+It applies only at the time of file or directory creation.
+It removes (masks) permissions from the system’s default permissions.
+It does not affect existing files.
+Umask controls default permissions.
+Default umask permissions are-
+Root and local_User umask - 022
+Check to umask _ command umask 
+0 -Special permissions- 
+0 -file owner permission
+2 -group permission-
+
+2 -other user permissions
+Full permissions - umask = permission 
+files and directories permission
+File 		666-022=644 
+		rw-.rw-.rw-. - rw-.-w-.-w- = rw-. r–.r–-
+Directory 	777-022=755
+		rwx.rwx.rwx. - rwx.-w-.-w- =rwx.r-x.r-x
+—----------------------------------------------------------------------------------------------------------
+All permissions - set of permission = umask
+Set of permissions -> directory user-rwx ; group-rwx ; other- —
+		         File         user-rw- ;  group-rw- ; other- —
+
+
+Special Permissions in Linux
+Special Permissions are advanced Linux permissions that modify how a file is executed or how a directory is accessed.
+Special permissions include:
+SUID (Set User ID)
+SGID (Set Group ID)
+Sticky Bit
+
+SUID (Set User ID)
+SUID is a special permission that allows a user to execute a file with the privileges of the file owner instead of the user who runs it.
+Mostly used with root-owned executable files.
+Displayed as s in the user execute position.
+chmod u+s command name with location
+chmod u+s /sbin/dmidecode (rwsr-xr-x)
+(here any local user will be able to access dmidecode command)
+chmod u-s /sbin/dmidecode (rwx r-x r-x)
+(used to remove the permissions-)
+
+SGID (Set Group ID)
+SGID is a special permission that allows a file or directory to operate with the group privileges of the file or directory owner.
+On files: the executable runs with the file’s group privileges.
+On directories: new files inherit the directory’s group ownership.
+Displayed as s in the group execute position.
+chmod g+s /file_name
+
+Sticky Bit
+Sticky Bit is a special permission applied to directories that restricts file deletion.
+Only the file owner, directory owner, or root user can delete files.
+Displayed as t in the other execute position.
+ 	chmod o+t /file_name
+
+
+—----------------------------------------------------------------------------------------------------------------
+
+ACL - Access control lists
+It is used to assign a special permission to a single user or a particular group to read write and execute a file or directory without changing the base ownership and permissions-
+setfacl -m u:user_name:permissions /file_name 		set permission-
+setfacl -m u:shree:rwx /google
+(Gives rwx permissions to the linux user on the directory)
+getfacl /file_name					check ACL permissions
+(Displays all ACL permissions applied to the file and directory)
+To remove access from user-
+Setfacl -x u:user_name /file_name
+setfacl -x u:shree /google
+You must remove all ACL permissions from that file or directory.
+
+Option 		meaning 
+-m 		modify /Add ACL
+-x		remove ACL
+-b		remove all ACL 
+getfacl 		view ACL
+
+Give ACL permissions to a group
+setfacl -m g:group_name /file_name		gives rwx permission to the linux group
+getfacl /file_name				check 
+Remove group permission-
+setfacl -x g:group_name /file_name
+Setfacl -b /file_name		removes all ACL permissions from the file or directory.
+
+_____________________________________________________________________________________________
+
+What is a sudo user ?
+A sudo user is a normal linux user who is allowed to execute commands with root (administrative) privileges using the sudo command.
+It provides temporary privileged access without logging in as the root user
+Using sudo a local user can perform administrative tasks securely.
+Sudo configuration file
+The sudo configuration is stored in 
+# vim /etc/sudoers
+(go to 100th line)
+Add local user_name with below permissions-
+Local_user ALL(ALL) ALL
+Localuser - username
+ALL	   - any host
+(ALL)       - any user
+ALL	  - any command
+
+Permission sudo access
+To allow a user to run sudo commands
+Meaning of sudo 
+Sudo stands for “supar user do”
+It means a local user can execute commands as the root user by the command with sudo.
+
+
+Archiving and compression.
+What is archiving ?
+Archiving means combining multiple files and folders into a single file.
+du -sh /etc -> can see size of file or folders.
+
+option
+-c -> create on archive
+-v -> view
+-f -> filename
+-t -> list the content from file
+-r -> append file to archive
+-x -> extract archive file
+
+tar - tape archive
+tar <option> <file-name.tar> <source_file>
+tar -cvf etc.tar /etc
+tar -rvf etc.tar /var
+tar -tvf etc.tar
+tar -xvf etc.tar -C /demo_file
+---
+What is compression ?
+compression is the process of reducing the size of file
+file becomes smaller.
+saves disk space
+transfer speed.
+
+tools     option     extension            unzip
+gzip        -z            etc.tar.gz             gunzip
+bzip2       -j            etc.tar.bz2           bunzip2
+xz          -J             etc.tar.xz              unxz
+---
+du -sh /etc  ---> 29MB
+tar -czvf etc.tar.gz /etc     ---> to compress file using gzip tool
+du -sh etc.tar.gz             ---> 5.0 MB
+tar -xzvf etc.tar.gz -C /media   ---> to extract using gzip tool
+
+tar -cjvf etc.tar.bz2 /etc  ---> to compress file using bzip2 tool
+du -sh etc.tar.bz2          ---> 4.4 MB
+tar -xjvf etc.tar.bz2 -C /media ---> to extract using bzip2 tool
+
+tar -cJvf etc.tar.xz /etc     ---> to compress file using xz tool
+du -sh etc.tar.xz             ---> 3.4 MB
+tar -xJvf etc.tar.xz -C /media   ---> to extract using gzip tool
+---
+(SHORT-CUT used in company)
+tar -cvf etc.tar /etc
+To compress                      To uncompress
+gzip etc.tar               ----> gunzip etc.tar.gz
+bzip2 etc.tar              ----> bunzip2 etc.tar.bz2
+xz etc.tar                 ----> unxz etc.tar.xz
+---
+
+Job Scheduling & Automation (Linux)
+
+Job Scheduling & Automation is a Linux system feature used to automatically execute tasks at predefined times or intervals.
+It allows administrators to run commands or scripts without manual intervention.
+Linux provides three main job scheduling tools:
+A) at – Non-periodic (one-time jobs)
+B) crontab – Periodic (repeating jobs)
+C) anacron – Periodic jobs for systems not running 24×7
+
+A) at Command (Non-Periodic Job)
+
+at command is used to schedule a job only once at a specified time.
+It is useful when you want to execute a task one time in the future without editing any configuration file.
+
+ Service name: atd
+ Jobs run in background
+Syntax: 
+at “HH:MM”
+atq	- lists “at” jobs
+atrm 	- remove a job 
+
+B) crontab Command (Periodic Job)
+
+crontab (cron table) is a file that contains scheduled jobs (cron entries) which run repeatedly at fixed time intervals.
+
+Cron jobs are executed by the cron daemon (crond).
+
+ Mostly used for daily, weekly, monthly automation
+ Works continuously as per schedule
+crontab -e 	= edit crontable
+crontab -l	= list crontable
+crontab -r 	= remove crontable
+
+What is anacron?
+anacron is used to run periodic jobs on systems that are not running 24×7 (like laptops).
+
+Package management is a method of installing, updating, removing, and managing software packages from specific repositories in a Linux system.
+Different Linux distributions use different package management tools.
+Red Hat–based distributions use:
+RPM (Red Hat Package Manager) – low-level package manager
+YUM (Yellowdog Updater, Modified) – high-level package manager
+DNF (Dandified YUM) – newer version of YUM
+Debian/Ubuntu-based distributions use:
+DPKG – low-level package manager
+APT (Advanced Package Tool) – high-level package manager
+
+
+RPM (Red Hat Package Manager) is a low-level package management system used in Red Hat–based Linux distributions to install, remove, query, and verify .rpm software packages. It maintains a database of installed packages but does not automatically resolve dependencies.
+RPM is a command-line package manager developed by Red Hat in 1997. It was designed to work on Red Hat–based systems. Today, RPM is a core component of many Linux distributions, including CentOS, Fedora, and Oracle Linux.
+The RPM package manager allows users to query, verify, install, upgrade, and remove software packages. Its main limitation is that it does not automatically resolve package dependencies or perform automatic package updates.
+
+A low-level package manager with basic functionality.
+Introduced in 1997 by red hat.
+Does not resolve dependencies.
+Can install a single package at one time.
+It does not support automatic upgrades.
+RPM does not support change rollback
+ping www.google.com
+ping 8.8.8.8 - to check network connection
+nmtui - to activate network connection
+
+wget       - download package
+curl -O    - download package
+
+To download any package -
+Open firefox
+Enter - tree package for centos
+Copy package link and paste in terminal at-
+wget past_link_free
+rpm -q (how many package are present in system)
+rpm -qa (package is installed or not)
+rpm -ivh full_package_name - install package.
+i - install
+v - verbose or output
+h - hashing 
+rpm -evh tree (only command name) package uninstall.
+e - erase 
+v - verbose 
+h - hashing
+rpm -qi tree - detail information of installed package
+rpm -qip tree_full_package_name = detail information of downloaded package
+rpm -ql = show path
+rpm -qc tree = show configuration files of package 
+rpm -qd tree = show documentation files of package.
+
+YUM is a package management tool in Linux used to install, update, remove, and manage software packages. It works with the RPM package manager and automatically handles dependencies.”
+Yum works with online repositories listed in the /etc/yum.repos.d
+Simple Explanation 
+YUM is used to install software in Linux.
+It downloads packages from online repositories.
+If a package needs another package, YUM installs it automatically.
+It makes software management easy and faster.
+A tool level front-end package manager with advanced functionality.
+Upgraded from yum in 2003
+Installs package dependencies automatically.
+We can install multiple packages at one time.
+It allows automatic upgrades to the latest available version.
+Yum allows any changes to be rolled back.
+
+Yum install httpd - install package
+Yumdownloader httpd
+yum list installed  - all installed packages are shown.
+Yum list installed | grep httpd -  to check if httpd is installed or not.
+yum reinstall (package_name) - to recover a missing command in a particular package.
+yum autoremove httpd - remove the package 
+yum remove httpd - only removes packages not dependencies 
+Permanent setup to remove packages with dependencies for command (yum remove httpd)
+
+vim /etc/yum.conf 
+Steps to create yum local repository-
+Step-1 
+mkdir /matfly
+cd /matfly 
+Yumdownloader tree
+Yumdownloader httpd
+Yumdownloader mysql
+Step -2 createrepo /matfly
+cd /matfly 
+Ls 
+repodate
+Step-3 
+cd /etc/yum.repos.d/		 (all repo are stored here)
+vim matfly.repo 			  -extension is compulsory
+[matfly-1]				  -id name
+name=matfly		                -repository name
+Baseurl http:// or  file:///matfly	              - directory location
+enable=1
+gpgcheck=0
+(1-on ,0-off)
+Save
+Step -4
+yum clean all 			cache data is cleaned
+Yum repolist 				user create matfly is also in repolist
+
+
+
+Partition management 
+Storage is a place where data is stored permanently and temporarily. 
+A hard drive can be divided into isolated sections, where each section manages Linux storage. These sections are called partitions.
+
+There are three types of partitions:
+1. Primary Partition
+A primary partition can be used to install and boot an operating system.
+A disk can have up to 4 primary partitions.
+
+2. Extended Partition
+An extended partition is a container for logical partitions.
+It cannot store data directly.
+If you do not create an extended partition, logical partitions cannot be created.
+
+3. Logical Partition
+Logical partitions exist inside the extended partition.
+They are commonly used to store data and filesystems.
+You can create multiple logical partitions within one extended partition.
+
+Key Filesystem Concepts
+1. Filesystem
+A filesystem controls how data is stored and retrieved on a partition.
+Examples: ext2 ,ext4, xfs, ext3.
+2. Ino\\\de
+An inode stores metadata about a file, such as:
+File permissions
+Owner and group
+File size
+Creation, modification, and access times
+It does not store the file name or actual data.
+3. Journaling
+Journaling allows the filesystem to recover automatically after an improper shutdown or system crash.
+It keeps track of changes before they are committed, helping prevent data corruption
+
+1. Create partition sdb
+Close centos machine
+Go to settings
+Go to storage
+Click on SATA add symbol
+Add drive & choose & ok
+
+
+2. File system
+Add 1 partition using fdisk
+fdisk /dev/sdb
+n – create partition
+d – delete partition
+e – extended partition
+I – logical partition
+w – save partition
+lsblk – used to see the created partition as sdb1 (primary partition)
+add file system
+mkfs. (tab) or mkfs -t
+mkfs.ext4 /dev/sdb1
+blkid
+partprobe – used to refresh
+
+
+3. Mount point
+Temporary mount
+mount /dev/sdb1 /mnt - can mount in any directory
+lsblk
+mount -a - refresh
+df -hT - used to check mount point
+cp -R /etc /boot /mnt
+ls /mnt
+umount /mnt - unmount the file system
+ls /mnt
+Permanent mount
+vim /etc/fstab
+add line as below
+/dev/sdb1 /mnt ext4 defaults 0 0
+Save the file
+(backup)dump file priority
+
+
+COMMANDS –
+lsblk – list block
+blkid – block ID
+fdisk /dev/sdb – to add partition is sdb
+n – to add new partition
+p – to create primary partition whose size will be fixed. We can create max 3 primary partitions
+e – to create extended partition. In extended we can create upto 60 logical partitions.
+I – to create logical partition
++100M, +1G – to allocate size
+w – save & exit
+d – to delete any partition
+mkfs. – to create file system
+mkfs.ext4 /dev/sdb1 – to assign file system
+mount /dev/sdb1 /mnt – to mount the file system in mnt
+umount /dev/sdb1 – remove mount file system
+df -hT – mount file is shown
+vim /etc/fstab – used for permanent mount
+partprobe – to refresh
+mount -a – to refresh mount file
+gdisk /dev/sdb – to create a GPT partition. We can create 128 GPT partitions.
+
+
+Logical volume manager -
+
+-it was originally written in 1998
+
+- Logical Volume Manager (LVM) is an extremely flexible disk management tool. Allowing you to create & resize logical disk volumes of multiple physical hard drives with no downtime.
+
+- Logical Volume Manager helps you manage your storage better re-size volumes dynamically.
+
+Volume Types:-
+
+1. Physical volume (PV) = Partition marked as usable space for logical volume,
+2. Volume Group (VG) = Collection of PV
+2. Logical volume (LV) = A piece of a VG
+
+There are 3 steps to create LVM –
+1. Physical volume – pvcreate pvs/pvdisplay
+2. Volume group – vgcreate vgs/vgdisplay
+3. Logical volume – lvcreate lvs/lvdisplay
+pvcreate /dev/sdb1 /dev/sdb5 - 2 partition together
+pvs
+vgcreate vg1 /dev/sdb1 /dev/sdb5 - 2 partition merged
+vgs
+lvcreate -L +1500M -n lv1 vg1 - how much storage to use from that partition created in
+ group (vg1/lv1)
+Allocate file system
+mkfs.ext4 /dev/vg1/lv1
+blkid
+mount /dev/vg1/lv1 /mnt
+cd /mnt
+df -hT
+To extend the size we use as –
+lvextend -L +1G /dev/vg1/lv1
+lvreduce -L -400M /dev/vg1/lv1
+To remove volume –
+lvremove /dev/vg1/lv1 – removes logical volume
+vgremove vg1 – remove volume group when all lv removes
+pvremove /dev/sdb1 – remove physical volume when all pv remove 
+
+
+What is the Internet?
+Definition:
+The Internet is a network of networks.
+It connects millions of computer networks around the world so they can communicate and share information.
+ARPANET- advanced research project agency network  1969
+Full Explanation:
+• It connects computers, servers, and mobile devices globally.
+• It allows data sharing across countries.
+• It is used for
+• Websites
+• Email
+• Video calls
+• Online banking
+• Social media
+
+What is network and network type ?
+A computer network is a group of computers connected to each other to share resources and data.
+Why is it used?
+Computers in a network can share:
+• Files
+• Printers
+• Internet connection
+• Applications
+• Data
+
+Characteristics of a Computer Network
+
+1️⃣ Resource Sharing
+Computers in a network can share files, printers, applications, and internet connection.
+2️⃣ Communication Speed
+Networks allow fast data transfer and quick communication between computers.
+3️⃣ Backup
+Data can be stored on a central server for backup and recovery.
+4️⃣ Scalability
+New computers and devices can be added easily without affecting the network.
+5️⃣ Reliability
+If one computer fails, other computers can still work. Data can be accessed from other systems.
+6️⃣ Software \& Hardware Sharing
+Both software (applications) and hardware (printers, storage) can be shared.
+7️⃣ Security
+Networks provide security through passwords, authentication, firewalls, and access control.
+
+Network types 
+PAN (Personal Area Network)
+A network that connects personal devices within a very small range (like a few meters).
+
+LAN (Local Area Network)
+A network that connects computers in a small area.
+
+MAN (Metropolitan Area Network)
+A network that connects computers within a city.
+
+WAN (Wide Area Network)
+A network that connects computers over large areas like countries or worldwide.
+
+Definition:
+NIC (Network Interface Card) is a hardware device that connects a computer to a network.
+1️⃣ Internal Network Card
+An internal network card is a NIC installed inside the computer motherboard to connect it to a network.
+ Example: Built-in Ethernet port in a desktop.
+2️⃣ External Network Card
+An external network card is a NIC connected outside the computer, usually through USB.
+ Example: USB Wi-Fi adapter.
+
+OSI Model
+Full Form:
+OSI – Open Systems Interconnection Model
+Developed By:
+Developed by ISO (International Organization for Standardization) in 1984.
+Definition:
+The OSI model is a 7-layer network architecture model used to understand how data is transmitted from one computer to another computer over a network.
+Important Points:
+1️⃣ It has 7 layers, and each layer has a specific function.
+2️⃣ All 7 layers work together to transmit data from one network to another across the world.
+7 Layers of OSI Model (Bottom to Top)
+1\. Physical Layer
+2\. Data Link Layer
+3\. Network Layer
+4\. Transport Layer
+5\. Session Layer
+6\. Presentation Layer
+7\. Application Layer
+
+IP RANGES –
+Class A 0-126        	N.H.H.H 255X255X255 = 2^24=16777214_host  
+Class B 128-191 	N.N.H.H 255X255 = 2^16=65,536
+Class C 192-223	N.N.N.H 255 = 2^8=254
+Class D 224-239 	Multicast
+Class E 240-255 	Scientific purpose
+
+2^0=1
+2^1=2
+2^2=4
+2^3=8
+2^4=16
+2^5=32
+2^6=64
+2^7=128
+1+2+4+8+16+32+128=255
+
+127 IP –
+
+It is a reserved IP. It is a special address known as the “LOOPBACK ADDRESS”.
+
+This is often used for testing \& troubleshooting network related software or service on your own
+
+machine without involving a network.
+IPv4 – 32 bit
+IPv6 – 128 bit
+Mac – 48 bit
+
+Private IP Ranges –
+Class A 10.0.0.0     - 10.255.255.255	 N.H.H.H	
+Class B 172.16.0.0 - 172.3	1.255.255 	 N.N.H.H                    
+Class C 192.168.0.0 - 192.168.255.255   N.N.N.H                   
+
+CIDR (Classless Interdomain Routing) –
+Range 0-32
+It is a notation used in IP addressing \& routing. CIDR allows for more flexible allocation of IP
+addresses than the older class based addressing system.
+
+ To find Host, Network, Netmask \& Magic number or Range –
+172.25.0.17/21    ( class-B)
+11111111,11111111,11111000,00000000
+8.8.?.8
+255.255. 248 .0_subnet mask
+
+2^0=1
+2^1=2
+2^2=4
+2^3=8
+2^4=16
+2^5=32
+2^6=64
+2^7=128
+1+2+4+8+16+32+128=255
+1-unstable bit	0-off_bit
+
+1_host 
+host=2^(off_bit)
+2^11=2048
+2048-2=2046 host
+2ip reserved 1_network 
+	          1_broadcast
+2_network 
+network=2^(on_bit)
+2^5=32 network
+
+3_netmask or subnet mask
+11111000
+2^7 2^6 2^5 2^4 2^3 128+64+32+16+8=248
+2^2 2^1 2^0 4+2+1=7 255-7=248
+Netmask 0r subnet mask 248
+
+Magic no 256/network
+256/32=8
+
+To add Adapter –
+
+Firstly create clone of centos machine
+
+Than add Adapter
+
+Virtual box – Centos 9 – settings – network – adapter 2 – tick enable – internal network – ok
+
+Same steps with clone machine
+
+To create private IP using GUI –
+
+Go to – applications – system tools – settings – network – ethernet (enp0s8) add – name – Ipv4 –
+
+manual – IP address – netmask – gateway – add
+FIREWALL
+
+Definition:
+
+A Firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predefined security rules.
+It provides an additional layer of security.
+It acts as a mediator between a host (server) and users who access the host’s web services.
+Daemon service: firewalld
+
+Web Hosting Services:
+Web hosting can be done using:
+• HTTP
+• Tomcat
+• Nginx
+
+⸻
+
+Types of Firewall:
+
+1) Software-Based Firewall
+• Runs on the Operating System
+• Example: firewalld, iptables
+• Used on Linux servers
+
+2) Hardware-Based Firewall
+• Dedicated physical device
+• Placed between two different networks
+• Mostly managed by the network team
+
+
+
+Web hosting are done with 3 services
+HTTP, TOMCAT, NGINX
+
+Types of firewall –
+Software Based – Running on O.S.
+Hardware Based – A dedicated appliance with firewall software between two different networks
+(mostly used by the network team).
+
+Tools on linux for managing firewall –
+
+iptables
+firewalld – newer version of centos, redhat, fedora, etc.
+
+
+Firewall is installed or not.
+rpm -qa | grep firewalld
+yum list install | grep firewalld
+
+
+To control/stop/start firewalld service –
+systemctl start firewalld
+systemctl enable firewalld
+systemctl stop firewalld
+systemctl disable firewalld
+systemctl status firewalld
+systemctl restart firewalld
+
+
+httpd port number – 80
+configuration file – vim /etc/httpd/conf/httpd.conf
+file location – vim /var/www/html/index.html
+demon service – httpd
+
+
+Steps to add HTTPD service in 1 system –
+
+yum install httpd
+vim /var/www/html/index.html
+<h1>
+Hello World !!!
+</h1>
+wq!
+systemctl start httpd
+systemctl enable httpd
+ifconfig
+curl localhost
+curl 172.25.0.4
+firefox
+localhost
+172.25.0.4
+
+
+Steps to check same message on 2nd clone centos machine using service –
+1 machine
+firewall-cmd --list -all
+firewall-cmd --list -services
+firewall-cmd --add -services=httpd --permanent
+firewall-cmd - -reload
+firewall-cmd - -list -all
+nmtui
+(check connection or network on both system IP’s should be in same ranges and in same network)
+2 machine
+ifconfig
+ping 8.8.8.8
+ping 172.25.0.4
+ping 172.25.0.6
+curl 172.25.0.4 (same msg will be displayed of 1 machine)
+firefox
+172.25.0.4 (same msg will be displayed of 1 machine)
+firewall-cmd --remove-service=httpd --permanent
+firewall-cmd --reload
+
+
+Steps to check same message on 2nd clone centos machine using ports –
+
+1 machine
+firewall-cmd --add-port=80/tcp --permanent
+firewall-cmd --reload
+2 machine
+curl 172.25.0.4
+firefox
+172.25.0.4
+firewall-cmd --remove-port=80/tcp --permanent
+firewall-cmd --add-service=http --permanet
+firewall-cmd --reload
+
+
+Port forwarding steps –
+1 machine
+vim /etc/httpd/conf/httpd.conf
+listen 8080
+qw!
+systemctl restart httpd
+2 machine
+curl 172.25.0.4 not accessable
+curl 172.25.0.4:8080 not accessable
+firefox
+172.25.0.4 not accessable
+172.25.0.4:8080 not accessable
+1 machine
+firewall-cmd --add-port=8080/tcp --permanent
+firewall-cmd --reload
+firewall-cmd --list-all
+2 machine
+curl 172.25.0.4:8080 accessable
+curl 172.25.0.4 not accessable
+1 machine
+firewall-cmd --add-forward-port=port=80:proto=tcp:toport=8080 --permanent
+firewall-cmd --reload
+2 machine
+curl 172.25.0.4 accessable
+1 machine
+firewall-cmd --remove-port=8080/tcp --permanent
+firewall-cmd --remove-forwarding-port=port=80:proto=tcp:toport=8080 --permanent
+firewall-cmd --reload
+vim /etc/httpd/conf/httpd.conf
+listen 80
+qw!
+systemctl restart httpd
+
+IP forwarding steps –
+
+We require 3 machines
+1 machine
+Ip address : 172.25.0.4
+curl localhost
+<h1>
+Hello World !!! This msg will display
+</h1>
+firewall-cmd - -list-all
+firewall-cmd --add-masquerade --permanent
+firewall-cmd --reload
+firewall-cmd --list-all
+firewall-cmd --add-forward-port=port=80:proto=tcp:toaddr=172.25.0.8 --permanent
+firewall-cmd --reload
+firewall-cmd --list-all
+2 machine
+Ip address : 172.25.0.6
+yum install httpd
+vim /var/www/html/index.html
+<h1>
+This is clone server page
+</h1>
+qw!
+systemctl start httpd
+systemctl enable httpd
+curl localhost
+firewall-cmd --list-all
+firewall-cmd --add-service=httpd --permanent
+firewall-cmd --reload
+firewall-cmd --add-masquerade --permanent
+firewall-cmd --reload
+firewall-cmd --list-all
+3 machine
+Ip address : 172.25.0.8
+ping 172.25.0.4
+ping 172.25.0.6
+curl 172.25.0.4 (2 machine msg will be displayed)
+
+
+
+SSH (Secure Shell)
+
+What is SSH?
+SSH (Secure Shell) is a network communication protocol that allows two computers/devices to communicate Passwords and data are not sent in plain text
+It protects against hacking and data interception
+
+SSH (Secure Shell) – Complete Notes
+• Default Port: 22
+• Configuration File: /etc/ssh/sshd_config
+• Packages:
+• openssh-server securely over a network.
+
+It is mainly used to remotely access and manage servers.
+All communication is done in encrypted format.
+
+Why is it called Secure Shell?
+It is called Secure because:Basic Information
+Communication between client and server is encrypted
+
+• openssh-clients
+• openssh
+• Daemon Service: sshd
+
+⸻
+
+Types of SSH Authentication
+
+There are two types of SSH authentication methods:
+1 - Password-Based Authentication
+It uses a username and password to allow users to access their shell remotely.
+ Description
+• It is the simplest method of SSH authentication.
+• The user provides the account password at the time of connection.
+• The password is encrypted during transmission.
+
+2 - Key-Based Authentication
+Key-based authentication uses a pair of cryptographic keys:
+• Public Key
+• Private Key
+This method is more secure than password-based authentication.
+How It Works
+• The public key is stored on the server.
+• The private key is kept on the client.
+• When connecting, SSH verifies the private key against the stored public key.
+
+Log Management (Corrected Notes)
+
+Definition
+
+Log Management refers to the process of collecting, storing, analyzing, monitoring, and securing log files generated by various system components, applications, and services running on a Linux-based system.
+
+It plays a crucial role in:
+
+Maintaining system health
+Troubleshooting issues
+Ensuring security
+Meeting compliance requirements
+
+All logs are stored in – cd /var/log
+
+
+boot.log Boot process information
+cron Scheduled job activity
+secure/auth.log User login & security logs
+maillog Mail server logs
+httpd Web server logs
+messages General system logs
+
+Boot log - 
+Stores information about the system boot process
+Shows which services started during boot
+Helps in troubleshooting boot-related errors
+Useful after system restart failures
+
+
+Cron log - 
+Records scheduled tasks (cron jobs)
+Confirms whether a job executed successfully
+Helps troubleshoot automation and backup tasks
+
+Secure -  
+Records user login attempts
+Tracks SSH login activity
+Shows failed login attempts
+Logs sudo command usage
+Very important for security monitoring
+
+Maillog -  
+Stores mail server activity
+Records emails sent and received
+Shows mail delivery errors
+Helps in troubleshooting mail server issues
+
+Httpd log -  
+Records website access details (IP address, request, status code)
+Stores web server error messages
+Helps troubleshoot 404 and 500 errors
+Used for traffic monitoring and analysis
+
+Messages - 
+Stores general system activity
+Records service start/stop messages
+Logs hardware and network-related events
+Most commonly used log file for troubleshooting
+
+Daemon service: rsyslog.service
+Today’s logs: journalctl --since today
+Config file: vim /etc/rsyslog.conf
+Default port: 514
+Reverse logs: journalctl -r
+Last logs: journalctl -n
+Custom log entry: logger "message"
+
+What is Centralized Logging?
+Centralized Logging in Linux means collecting and storing log files from multiple systems (servers, applications, network devices, etc.) into one central server.
+Instead of checking logs on each machine separately, an administrator can monitor everything from a single location.
+
+Store all logs in one central system
+Easy monitoring & troubleshooting
+Long-term log retention
+Better security & compliance
+Faster incident investigation
+
+To create centralized log –
+Check net connection on both machine
+ping 8.8.8.8
+ifconfig
+ping 172.25.0.4
+ping 172.25.0.6
+server machine
+vim /etc/rsyslog.conf
+:set nu
+37 and 38 line uncomment
+(add manual line in 39 and 40)
+39 $template tmplAuth,”/var/log/%HOSTNAME%/%PROGRAMNAME%.log”
+40 *.* ?tmplAuth
+:qw!
+systemctl restart rsyslog.service
+cd /var/log
+ls (vbox) 
+firewall-cmd --list -all
+firewall-cmd --add-port=514/tcp --permanent
+firewall-cmd --reload
+client machine
+vim /etc/rsyslog.conf
+:set nu
+(Last second line)
+. @@172.25.0.4:514
+:wq!
+systemctl restart rsyslog.service
+server machine
+cd /var/log
+ls
+machine.)
+(Directory will get created as client. All the log data of client machine will get stored in server
+
+Log Rotation is an automated process used to manage log files by controlling their size, age, or number.
+When a log file reaches a defined maximum size, age, or number of rotations:
+The old file is renamed
+It is compressed
+A new log file is created with the original name
+The application continues writing logs to the new file
+In simple words:
+Log Rotation automatically manages log files so they don’t grow too large and remain organized efficiently.
+Configuration file – cd /etc/lovgrotate.d
+vim /etc/logrotate.conf
+Example :- 
+vim /etc/logrotate.d/demo
+/root/demo/*.log {
+weekly
+missingok
+rotate 4
+compress
+copytruncate
+:wq!
+cd
+mkdir /root/demo
+echo “hello” > /root/demo/file.log
+logrotate -f /etc/logrotate.conf
+Gunzip
+
+
+An instance of an program is called a process any command that you give to your Linux machine starts a new process
+
+ps	-process status 
+	-used to display all the running process in Linux system
+ps 	-command current shell show.
+PID 	-unique process ID
+TTY	-terminal type of user logged in to 
+TIME	-amount of CPU in min and sec that process has been running 
+CMD 	-name of the command that launched.
+ps (process status) used to display all the running processes in the Linux system.
+ps -e To see all the running processes
+ps -e | more
+ps -ef  (for full format)
+ps aux To see all the running processes in BSD (Berkeley software distribution) it gives you more information.
+ To see the process by username
+ps -u <user_name>
+ps -g <group_name>
+ps -u root | more
+ps -ejH  To see the process tree
+ps -ejH | grep httpd 
+Systemctl status httpd
+
+kill command - used to terminate a manually 
+syntax 
+kill [option] [PID]
+
+kill	-command 
+option	-signal name or no
+PID	-process ID
+
+kill -l -to see all the signal names 
+
+most widely used kill command.
+
+kill PID
+kill -1 	-to restart the process
+kill -2 	-Interrupt from (keyboard like) (Ctrl+c)
+kill -9		-forcefully terminate the process
+kill -15 	-kill process gracefully (shutdown)
+
+job will show active jobs 
+bg	-resume jobs to the background
+fg 	-resume jobs to the foreground
+
+how to resume a specific jobs
+bg % <job_ID>
+FG % <job-ID>
+Top command - the top (table of processes) command shows a real_time view of the running process in linux and displays kernel managed tasks.
+The command also provides a system information summary that shows resource utilization , cpu and memory usage.
+
+Apache Tomcat – Definition
+
+Apache Tomcat is an open-source web server and servlet container used to run and deploy Java-based web applications.
+
+Uses of Tomcat
+
+* To run Java web applications
+* To deploy Java web applications
+* To handle HTTP requests from users
+* To send the application response back to the user
+
+“Tomcat is an open-source web server and servlet container used to run and deploy Java-based web applications. Tomcat requires Java to run, so we need to install Java before running Tomcat. The default port of Tomcat is 8080.”
+
+
+What is the database? 
+A database is a structured collection of data that is stored electronically and organized for easy access, modification, and retrieval. A database can store different types of data, including words, numbers, images, videos, and files.
+
+Interview preparation
+
+A database is an organized collection of data that allows us to easily store, access, modify, and retrieve information.
+
+What is MariaDB?
+
+MariaDB is an Open-Source Relational Database Management System (RDBMS) used to store, organize, manage, and retrieve data.
+
+In MariaDB, data is stored in tables in the form of rows and columns. Using SQL, users can create, read, update, and delete data.
+
+MariaDB also provides various features to manage users, permissions, security, and databases.
+
+MariaDB Installation
+
+yum install mariadb* -y    
+
+This command is used to install MariaDB-related packages on a Linux system.
+
+mysql_secure_installation → Used for initial security configuration of MariaDB.
+ ALTER USER → Used to set or change a user’s password.
+systemctl start mariadb.service 
+
+This command is used to start the MariaDB service immediately.
+systemctl enable mariadb.service
+
+This command is used to automatically start the MariaDB service whenever the system boots or restarts.
+
+mysql -h localhost -u root -p
+
+This command is used to connect to the local MariaDB/MySQL server using the root user and authenticate with a password.
+Show databases; 
+This command is used to display all databases available on the MariaDB/MySQL server.
+
+CREATE DATABASE student_db;
+
+USE student_db;
+
+CREATE TABLE students (
+    id INT,
+    name VARCHAR(50),
+    course VARCHAR(50)
+);
+
+INSERT INTO students VALUES
+(1, 'Rahul', 'Linux');
+
+SELECT * FROM students;
+
+Exit 
+By 
+Thanks for mariadb 
+Notes definition:
+mysqldump is a command-line utility used to take a backup or export a MariaDB/MySQL database in SQL format.
+mysqldump -u root -p student_db > student_db_backup.sql
+Meaning of each part:
+mysqldump → Utility used to take a database backup.
+-u root → Uses the root user.
+-p → Prompts for the password.
+database_name → Name of the database to back up.
+> → Redirects the output to a file.
+backup.sql → The SQL backup file.
+This creates a SQL backup file containing the database structure and data.
+_____________________________________________________________________________________________
+ 
+Cloud computing (AWS)
+1. Cloud Computing
+Introduction
+Benefits (Cost Saving, Scalability, High Availability, Flexibility)
+Characteristics (On-Demand, Resource Pooling, Broad Network Access, Rapid Elasticity, Measured Service)
+2. Cloud Service Models
+IaaS (Infrastructure as a Service) – Virtual Machines, Storage, Network
+PaaS (Platform as a Service) – Application Development Platform
+SaaS (Software as a Service) – Software over Internet
+DaaS (Desktop as a Service) – Virtual Desktop
+FaaS (Function as a Service) – Serverless Computing
+3. Cloud Deployment Models
+Public Cloud
+Private Cloud
+Hybrid Cloud
+Community Cloud
+4. Cloud Computing Architecture
+Front End
+Back End
+Virtualization
+Hypervisor
+Virtual Machines (VMs)
+5. Cloud Storage
+Object Storage
+Block Storage
+File Storage
+Backup
+Archive Storage
+6. Cloud Security & Privacy
+IAM (Identity and Access Management)
+Authentication
+Authorization
+MFA
+Data Privacy
+Encryption
+7. Cloud Networking
+VPC (Virtual Private Cloud)
+Subnets
+Route Tables
+Internet Gateway
+NAT Gateway
+SDN (Software Defined Networking)
+Load Balancer
+8. Cloud Platforms / Services
+AWS
+Amazon Web Services EC2
+S3
+RDS
+Lambda
+VPC
+IAM
+CloudWatch
+
+Cloud Computing
+
+Introduction
+
+Cloud Computing
+Cloud computing is the on-demand delivery of computing resources like servers, storage, and applications over the internet with pay-as-you-go pricing.
+
+It allows users to store, manage, and process data online using remote servers instead of local computers.
+
+Cloud         = Network of remote servers on the internet
+Computing = Process of storing, managing, and processing data using computers
+
+Service Providers
+Amazon Web Services (AWS)
+Microsoft Azure
+Google Cloud Platform
+IBM Cloud
+Oracle Cloud
+Alibaba Cloud
+VMware Cloud
+
+Traditional IT Infrastructure Requirements 
+
+"Before Cloud Computing, companies had to build and manage their own IT infrastructure. This included purchasing servers, storage devices, networking equipment, power backup systems, cooling systems, and hiring IT staff to maintain everything. This setup is called Traditional IT Infrastructure."
+Example:
+If a company wants to host a website, it needs:
+🖥️ Physical Servers
+💾 Storage Devices
+🌐 Network Equipment (Routers & Switches)
+⚡ Power Backup (UPS/Generator)
+❄️ Cooling Systems
+👨‍💻 IT Administrators and Support Staff
+USER-10k+10k+10k+10k 
+Advantages of Cloud Computing
+
+Cost Saving	- No need to buy expensive hardware/software. Pay only for what you use.
+Accessibility    - Access data anytime, anywhere (Example: Google Drive)
+Scalability       -Increase or decrease resources as needed.
+Automatic Updates- Cloud providers handle maintenance and updates.
+
+Characteristics of Cloud Computing
+
+On-Demand Self-Service	Users can provision resources without human interaction.
+Broad Network Access	Services are accessible via the internet from any device.
+Resource Pooling	            Resources are shared among multiple users.
+Rapid Elasticity (Scalability)	Resources can be quickly scaled up or down.
+Measured Service (Pay-as-you-go)Pay only for what you use.
+Security                                   Uses encryption, authentication, and firewalls.
+High Reliability	             Systems ensure ~99.99% uptime.
+
+
+Cloud Deployment Models
+
+🔹 Public Cloud
+Available to everyone over the internet
+Low cost, scalable, easy to use
+
+🔹 Private Cloud
+Dedicated to a single organization
+More control and security
+
+🔹 Hybrid Cloud
+Combination of public and private cloud
+
+🔹 Community Cloud
+Shared by organizations with similar requirements
+
+
+ Cloud Service Models
+
+🔹 IaaS (Infrastructure as a Service)
+Provides virtual servers, storage, networking
+Example: Amazon EC2
+
+🔹 PaaS (Platform as a Service)
+Platform for application development and deployment
+Example: Azure App Service
+
+🔹 SaaS (Software as a Service)
+Ready-to-use software via internet
+Example: Google Workspace
+
+
+
+Virtualization
+Definition:
+ Virtualization is the process of creating a virtual version of a computer system, allowing one physical machine to run multiple Virtual Machines (VMs).
+ Each VM works like a separate computer.
+Example:
+Physical Machine
+ → Hardware
+ → Windows OS
+ → Virtualization Software
+ → Linux / Other OS
+
+How It Works?
+Using virtualization, we can run multiple operating systems on a single computer.
+For this, we use a Hypervisor.
+
+Hypervisor
+Definition:
+ A Hypervisor is software that creates and manages Virtual Machines (VMs).
+Work:
+ It shares hardware resources like CPU, RAM, and Storage between multiple VMs.
+Examples:
+Oracle VM VirtualBox
+VMware
+Hyper-V
+
+How Hypervisor Works?
+Physical Computer
+ (20GB RAM, 100GB HDD)
+ ↓
+ Hypervisor
+ ↓
+ VM 1 → Linux (4GB RAM, 10GB HDD)
+ VM 2 → macOS (6GB RAM, 20GB HDD)
+Points:
+Shares hardware resources
+Each VM gets separate CPU, RAM, Storage
+VMs are fully isolated (independent)
+
+Benefits of VM
+✅ No need for extra hardware
+ ✅ No risk to the main operating system
+ ✅ Easy testing on different operating systems
+ ✅ Multiple OS can run on one machine
+
+Short Exam Definition:
+ Virtualization is a technology that allows multiple operating systems to run on a single physical machine using a hypervisor.
+
+
+🌩️ Amazon Web Services (AWS)
+
+📌 What is AWS?
+
+Amazon Web Services (AWS) is a cloud computing platform that provides on-demand IT resources such as:
+
+Servers (Compute)
+Storage
+Databases
+over the internet, with flexible pricing.
+
+⭐ What Makes AWS Special?
+🚀 First Mover Advantage
+AWS was launched in 2006
+It has more experience than most cloud providers
+
+🌍 Global Infrastructure
+
+AWS has Regions and Availability Zones (AZs) worldwide
+Ensures:
+High Availability
+Low Latency
+Fault Tolerance
+🧰 Wide Range of Services
+
+AWS provides 240+ services, including:
+
+💻 Compute → EC2
+💾 Storage → S3
+🗄️ Database → RDS
+🤖 AI & Machine Learning
+🔐 Security
+
+
+📈 Scalability
+Easily scale up or down based on demand
+No need to buy physical hardware
+
+💰 Pay-As-You-Go Pricing
+Pay only for what you use
+No upfront cost
+
+🔒 High Security
+Strong security features
+Compliance with global standards
+
+✅(Interview Ready)
+
+AWS is a cloud platform that provides scalable, secure, and cost-effective IT resources over the internet with a global infrastructure and a wide range of services.
+
+Amazon IAM ( Identity and Access Management )
+
+IAM is a service provided by Amazon Web Services that helps you securely control access to AWS resources.
+It allows you to manage users, groups, roles, and permissions to define who can access what within your AWS environment.
+
+🔹 Key Points
+Free Service → IAM is offered at no additional cost (you only pay for AWS resources, not IAM).
+Global Service → IAM works globally (not region-specific).
+
+🔹 IAM Resources (4 Types)
+User
+An individual person or application that has access to AWS.
+Group
+A collection of users with the same permissions.
+Role
+Provides temporary permissions to users, applications, or AWS services.
+Policy
+A JSON document that defines what actions are allowed or denied.
+
+🔹 MFA (Multi-Factor Authentication)
+
+MFA
+MFA (Multi-Factor Authentication) is an extra layer of security that requires users to provide two or more forms of verification, like a password and a code from their phone, to access their accounts.
+Login Process:-
+
+Enter username & password
+Enter MFA code from authentication app/device
+TOTP (Time-based One-Time Password)
+A temporary code that changes every few seconds.
+
+🔹 ARN (Amazon Resource Name)
+
+ARN is a unique identifier used to identify AWS resources across all AWS services.
+
+Access keys are used to make programmatic requests to AWS through the AWS CLI, AWS Tools for PowerShell, AWS SDKs, or direct AWS API calls. A user can have a maximum of two access keys at a time, either active or inactive.
+
+Simple Meaning:
+
+Access keys = Access Key ID + Secret Access Key
+Used when you want to connect AWS using commands, scripts, automation, or applications.
+
+Group in AWS
+A Group is a collection of users that share the same permissions.
+
+Instead of assigning permissions to each user individually, you attach a policy to a group, and all users in that group automatically get those permissions.
+
+
+Policy in AWS IAM
+
+Policy is a JSON document in Amazon Web Services that defines permissions.
+It specifies what actions are allowed or denied for users, groups, or roles to access AWS resources.
+
+visual policy is GUI-Based method used to create IAM policies without writing code
+
+JSON policy is policy written in json format to define permission in AWS IAM.
+
+What is an IAM Role?
+
+An IAM Role is a set of permissions that can be temporarily assigned to a user, application, or AWS service.
+
+A Role is like a permission package that you give to someone for a limited time.
+Amazon S3 (Simple Storage Service)
+Amazon S3 is a cloud-based storage service provided by AWS that allows you to store, manage, and retrieve large amounts of data such as files, images, videos, documents, logs, and backups securely from anywhere over the internet.
+It is a highly reliable, scalable, durable, and cost-effective object storage service.
+
+Key Points
+1. Store Data as Objects
+In Amazon S3, data is stored as Objects.
+File = Object
+Objects are stored inside Buckets
+Examples:
+photo.jpg
+video.mp4
+backup.zip
+report.pdf
+
+2. Globally Unique Bucket Name
+Each S3 bucket name must be unique across all AWS accounts globally.
+Example:
+mycompanybackup123 ✔
+mycompanybackup123 again ✘ (already used)
+
+3. Region Specific
+Each bucket is created in a specific AWS Region.
+Examples:
+Mumbai (ap-south-1)
+Ohio (us-east-2)
+London (eu-west-2)
+Your data is stored in the selected region unless replication is configured.
+
+Features of Amazon S3
+Durability
+Amazon S3 provides 99.999999999% durability (11 nines).
+Your data is protected across multiple devices/facilities.
+Availability
+Provides 99.99% availability (varies by storage class).
+Your data can be accessed anytime.
+Cost Effective
+Pay only for the storage you use.
+Example:
+ If you store 100 GB, you pay only for 100 GB plus requests/transfer as applicable.
+Scalability
+Virtually unlimited storage capacity.
+You can store data from KBs to petabytes.
+Security
+Amazon S3 offers strong security features:
+IAM Access Control
+Bucket Policies
+ACLs (legacy/limited use)
+Encryption (SSE-S3, SSE-KMS, SSE-C)
+Versioning
+MFA Delete
+Access Logs
+
+Types of Storage
+1. Object Storage
+Stores data as files/objects with metadata.
+Example: Amazon S3
+Used for:
+Images
+Videos
+Documents
+Logs
+Backups
+Static website files
+
+2. Block Storage
+Stores data in blocks.
+Example: Amazon EBS
+Used for:
+Operating System disks
+Databases
+High-performance applications
+
+Interview Short Answer
+Amazon S3 is a secure, scalable, durable, and cost-effective object storage service in AWS used to store and retrieve any amount of data from anywhere.
+
+
+
+Amazon EC2 (Elastic Compute Cloud)
+
+
+Amazon EC2 (Elastic Compute Cloud) is a service provided by Amazon Web Services that allows you to run virtual servers (called instances) in the cloud.
+
+-Simple Definition
+EC2 is a cloud service that provides resizable computing power so you can run applications without buying physical hardware.
+
+Key Features
+
+Virtual Servers (Instances)
+You can launch servers with different CPU, RAM, and storage configurations.
+
+Scalability
+Increase or decrease resources as per your requirement.
+
+Pay-as-you-go
+You only pay for the time you use the instance.
+
+Security
+Works with security groups, key pairs, and IAM for access control.
+
+Multiple OS Support
+Supports Linux, Windows, etc.
+
+
+What is a Security Group?
+It controls who can access your instance and what traffic is allowed.
+
+Simple Definition
+Security Group = Rules that allow or deny network traffic (inbound & outbound).
+
+Security Group is a firewall that controls traffic to and from your EC2 instance.
+
+
+In Amazon Web Services EC2, Status Checks are used to monitor the health of your instance.
+
+What is Status Check?
+Status check helps you know whether your EC2 instance is running properly or not.
+
+Status Check Results
+Meaning of 3/3, 2/3, 1/3, 0/3 Status Checks in EC2
+Yes, these checks are related to hardware, operating system, and network health of the instance.
+3/3 Passed ✅
+The instance is healthy.
+Possible meaning:
+AWS hardware is working properly
+
+
+Virtual machine is running normally
+
+
+Operating system is reachable
+
+
+Network connectivity is fine
+
+
+2/3 Passed ⚠️
+One check failed.
+Possible issues:
+OS boot problem
+
+
+Network reachability issue
+
+
+Temporary AWS host problem
+
+
+Disk delay or mount issue
+
+
+1/3 Passed ❌
+Multiple checks failed.
+Possible issues:
+OS is stuck or frozen
+
+
+Hardware resource problem
+
+
+Network unavailable
+
+
+Instance did not boot properly
+
+
+0/3 Passed 🚨
+Serious issue.
+Possible issues:
+Hardware failure
+
+
+Instance crash
+
+
+Kernel panic
+
+
+Major storage or network problem
+
+
+Simple Explanation
+EC2 status checks show whether the instance hardware, operating system, and network are working correctly. More passed checks mean the instance is healthy. Failed checks indicate system or software problems.
+What is a Key Pair?
+A Key Pair is used for secure login access to an EC2 instance.
+It has two parts:
+	•	Public Key – Stored in AWS
+	•	Private Key (.pem file) – Stored with the user
+Simple Explanation
+An Instance is a virtual server in AWS. A Key Pair is used for secure access and login to the EC2 instance. It helps connect safely to the server.
+
+In Amazon Web Services, EC2 instance types are grouped into 5 main categories.
+
+ 1. General Purpose
+Balanced CPU, memory, and networking
+Example: t2, t3, t4g, m5
+Use: Web servers, small databases
+
+ 2. Compute Optimized
+High CPU performance
+Example: c5, c6g
+Use: Batch processing, gaming servers
+
+ 3. Memory Optimized
+High RAM
+Example: r5, x1
+Use: Big data, in-memory databases
+
+ 4. Storage Optimized
+High disk throughput & IOPS
+Example: i3, d2
+Use: Data warehousing, logging
+
+ 5. Accelerated Computing
+Uses GPU / hardware accelerators
+Example: p3, g4
+Use: Machine learning, graphics
+
+ 6 High Performance Computing (HPC)
+HPC is not an instance type, it is a workload that uses powerful EC2 instances.
+
+
+Key AWS EC2 Purchasing Options
+
+On-Demand Instances: Pay for compute capacity by the second or hour with no long-term commitments, ideal for short-term, unpredictable, or developing workloads.
+
+Savings Plans: A flexible model offering up to 72% savings (compared to on-demand) in exchange for a commitment to a consistent amount of usage (measured in $/hour) for a 1 or 3-year term.
+
+Reserved Instances (RIs): Provide up to 75% savings for committing to a specific instance configuration (type, region) for 1 or 3 years. Best for steady-state workloads.
+
+Spot Instances: Utilize unused EC2 capacity at discounts up to 90%. AWS can reclaim these, so they are best for interruption-tolerant tasks like batch processing or CI/CD.
+
+Dedicated Hosts: Physical servers dedicated to your use, designed for compliance or licensing requirements, which can be purchased on-demand or as reservations.
+
+
+Amazon Machine Image (AMI)
+
+What is AMI?
+An Amazon Machine Image (AMI) is a pre-configured template in AWS used to create virtual servers.
+
+Network and Security
+
+What is a Security Group?
+It controls who can access your instance and what traffic is allowed.
+
+
+Simple Definition
+Security Group = Rules that allow or deny network traffic (inbound & outbound).
+
+Security Group is a firewall that controls traffic to and from your EC2 instance.
+
+
+Elastic ip is static ipv4 address provided by AWS that you can assign to an ec2 instance
+( a normal public ip may change when you stop and start an instance -but an Elastic ip stays the same until you release it)
+
+Amazon Elastic Block Store.
+
+AWS-EBS is a cloud-based storage service that provides durable, high-performance block storage for use with Amazon EC2 instance.
+it works like a virtual hard drive, allowing you to store and access data when your EC2 instance are stopped or terminated.
+
+SSD-Backed Volumes (Transactional & Boot) 
+
+General Purpose SSD (gp3/gp2): Balances cost and performance for most workloads, such as boot volumes, virtual desktops, and dev/test environments. gp3 offers the latest, cost-effective performance, allowing independent scaling of IOPS and throughput.
+
+Provisioned IOPS SSD (io2/io1): Designed for high-performance, I/O-intensive workloads like large databases (SAP HANA, SQL Server). io2 offers higher durability and performance per GB than io1.
+
+
+HDD-Backed Volumes (Throughput & Big Data) 
+
+Throughput Optimized HDD (st1): Ideal for frequently accessed, throughput-intensive workloads, such as MapReduce, Kafka, and log processing.
+
+Cold HDD (sc1): Lowest-cost storage for infrequently accessed, large, sequential data (e.g., cold data warehouses)
+
+
+In AWS, Snapshot means a backup copy of your storage/data.
+ It is mainly used to save data safely so you can restore it later if anything happens.
+Most commonly, snapshots are used with Amazon Web Services services like:
+Amazon EBS
+Amazon RDS
+Simple Definition
+A snapshot is a point-in-time backup of a disk or database.
+Example:
+ Suppose your EC2 server has important files.
+ If you take a snapshot today, AWS stores a copy of that data.
+ Later, if the server crashes or data gets deleted, you can restore it using the snapshot.
+Features of Snapshot
+Backup storage
+Data recovery
+Stored in S3 internally by AWS
+Incremental backup (only changed data is saved after first snapshot)
+Used for disaster recovery
+Example
+Imagine:
+You have a 100 GB EBS volume.
+You take Snapshot 1 → full backup.
+Later only 10 GB changes.
+Snapshot 2 stores only changed 10 GB.
+This saves storage and cost.
+Uses of Snapshot
+Backup important data
+Restore deleted files
+Create new volumes
+Disaster recovery
+Migration between regions
+Small Real-Life Example
+Mobile gallery backup sarkha samaj:
+ Google Photos backup jasa photo save karto, tasa AWS Snapshot data save karto.
+One-Line Interview Answer
+“Snapshot in AWS is a point-in-time backup of storage or database used for data recovery and backup purposes.”
+
+In Amazon EBS, Lifecycle Policy is used to automate snapshot management.
+It automatically:
+Creates snapshots
+Deletes old snapshots
+Manages backups without manual work
+Simple Definition
+Lifecycle Policy is a rule that automatically manages EBS snapshots based on a schedule.
+Example
+Suppose you create a policy:
+Take snapshot every day at 10 PM
+Keep snapshots for 7 days
+Then AWS will:
+Automatically create daily snapshots
+Automatically delete snapshots older than 7 days
+Uses of Lifecycle Policy
+Automatic backup
+Data protection
+Storage management
+Disaster recovery
+Saves time and manual effort
+Important Point
+Lifecycle policies are managed using:
+ Amazon Data Lifecycle Manager
+Real-Life Example
+Like mobile phones automatically back up photos to cloud storage, EBS Lifecycle Policy automatically backs up data using snapshots.
+Interview Short Answer
+“EBS Lifecycle Policy is used to automate the creation and deletion of snapshots for backup and storage management.”
+
+
+load balancing
+
+scalability - scalability means the ability  to grow your system resources when your application or website gets more traffic or more users.
+
+vertical scalability (scaling up) - vertical scalability means adding more power ( like - cpu,ram,storage ) to your existing server
+t2.micro - mx.large
+
+horizontal scalability (scaling out) - horizontal scalability means adding more instance (server) to distribute the load you can add more EC2-instance behind load balancer
+
+load balancing is the process of distributing network traffic across multiple servers to ensure no single server is overloaded.
+
+Round robin is a load balancing algorithm that distributes requests sequentially across servers in cyclic order.
+
+
+Auto scaling group
+
+AWS ASG - Auto scaling group is a service that automatically adds or removes ec2 instances based on demand to ensure your application is always available.
+It helps scale up when more capacity is needed and scale down during low usage to save costs, keeping the right number of servers running at all times.
+
+
+VPC (Virtual Private Cloud)
+
+VPC (Virtual Private Cloud) is a private virtual network inside cloud platforms like AWS. It allows you to launch resources such as servers, databases, and applications in an isolated network.
+vpc is like network
+isolated network in aws
+by default one vpc is created inside every region
+
+Why VPC is used:
+Security 	– Your resources stay in a private network with controlled access.
+Isolation 	– Separate environment from other users in the cloud.
+Control 	– You can choose IP range, subnets, routing tables, firewalls, etc.
+Scalability 	– Easily add more servers/resources when needed.
+Connectivity 	– Connect your cloud network with your office/home network using VPN.
+
+Components of VPC:
+CIDR Block		 – Defines IP address range
+Subnets		 – Divides network into smaller parts (Public / Private)
+Route Table		 – Controls traffic routing
+Internet Gateway	 – Provides internet access
+Security Group 	– Instance-level firewall
+NACL 			– Subnet-level firewall
+NAT Gateway 		– Gives internet access to private servers
+
+What is subnet ?
+A subnet is a logical subdivision of a larger network or ip network that's broken  into smaller  more manageable segments.
+
+booking ip-
+network address
+broadcast address
+vpc router
+DNS server
+future user
+
+An internet gateway is a vpc component that allows communication between vpc and the internet.
+
+A route table is a set of rules that controls where network traffic from a subnet or gateway is directed.
+
+A NAT gateway provides internet access to private subnet resources without allowing inbound internet traffic.
+
+vpc peering is a networking connection between two vpc that enables private communication between them.
+
+or
+
+A vpc peering connection is a networking connection between two vpc that enable you or route traffic between them privately instances either vpc can communication with each other as if they are within
+
+when you launch an EC2 instance, you do not need to manually configure network settings. DHCP automatically provides them.
+
+DHCP provide in AWS
+ 
+Private ip address
+subnet mask
+default gateway
+DNS server
+Domain name
+
+AWS vpc uses a DHCP  option set
+domain name
+DNS server
+NTP server
+
+Elastic ip is static ipv4 address provided by AWS that you can assign to an ec2 instance
+( a normal public ip may change when you stop and start an instance -but an Elastic ip stays the same until you release it)
+
+RDS relational database service
+
+
+database is structured collection of data that is stored electronically and organized for easy access modification and retrieval database can store any type of data including works, numbers ,image , videos, file
+
+RDS relational database service - is a fully managed relational database service by AWS that handles backup patching monitoring and maintenance automatically allowing users to focus only on using the database. 
+
+Supported Database Engines
+MySQL
+
+
+PostgreSQL
+
+
+MariaDB
+
+
+Oracle
+
+
+SQL Server
+
+
+Amazon Aurora
+
+
+Key Features
+1. Managed Service
+AWS handles:
+Installation
+
+
+Patching
+
+
+Maintenance
+
+
+Monitoring
+
+
+2. Automated Backups
+Automatic backups available
+
+
+Point-in-time recovery supported
+
+
+3. Scalability
+Increase storage easily
+
+
+Change instance size as needed
+
+
+4. High Availability
+Multi-AZ deployment for failover support
+
+
+5. Security
+IAM access control
+
+
+Security Groups
+
+
+Encryption support
+
+
+Uses of RDS
+Web application databases
+
+
+E-commerce websites
+
+
+Student projects
+
+
+Production applications
+Simple Explanation
+RDS is a managed database service in AWS used to create and manage relational databases like MySQL and PostgreSQL without handling server maintenance manually.
+Burstable Class is a low-cost AWS RDS instance type that provides low baseline CPU performance during normal usage, but when workload increases, it can temporarily give higher CPU power using CPU credits. 
+
+
+Proxy means a middle service that works between user and server. It receives requests from users, forwards them to the main server, and sends the response back.
+RDS Proxy is a fully managed, highly available database proxy that improves application scalability, resiliency, and security.
+Example:
+User → Proxy → Server
+Short Line:
+Proxy is an intermediary that manages communication between client and server.
+
+require_secure_transport 
+This security requirement is used to protect data.
+Amazon RDS blocks insecure connections and allows only encrypted SSL connections to protect login credentials and database data.
+mysql -h endpoint -u admin -p --ssl-mode=REQUIRED
+
+This means your MySQL client is outdated (likely MySQL 5.x) and does not support 
+So try this command : mysql -h endpoint -u admin -p --ssl
+Simple Explanation:
+SSL = Secure Sockets Layer
+ It is a security technology used to send data safely over the network using encryption.
+Short Answer
+This is not a problem, it is a security feature.
+
+Project -1 RDS backups can be automated by AWS or manually taken using mysqldump and stored on an EC2 instance.
+AWS RDS to EC2 Migration Project (Step by Step)
+Step 1: Create RDS Database
+Login to AWS Console
+Search RDS
+Click Create Database
+Select Mariadb Engine
+Username: admin
+Password: shree123
+Launch Database
+
+Step 2: Create Security Group
+Create Security Group and allow these ports:
+SSH Port 22 → For EC2 login
+MySQL Port 3306 → For RDS connection
+
+Step 3: Create EC2 Instance
+Launch EC2 Instance
+Select Amazon Linux / Ubuntu
+Attach same Security Group
+Download Key Pair
+Launch Instance
+
+Step 4: Connect EC2 to RDS using CLI
+Install MySQL/Mariadb105 Client if needed:
+sudo yum install mariadb105* -y
+Connect RDS:
+mysql -h your-rds-endpoint -u admin -p --ssl
+Enter password:
+shree123
+Congratulations 🎉
+You have successfully connected EC2 to RDS.
+
+Create Database and Table
+Show Databases
+show databases;
+Create Database
+create database Mentore;
+Use Database
+use Mentore;
+Show Tables
+show tables;
+Create Table
+create table student_info (rollno int, name varchar(20));
+Insert Data
+insert into student_info values (1,'Sanket');
+View Data
+select * from student_info;
+Exit MySQL
+exit
+
+Migration from RDS to EC2 Instance
+Take Backup using mysqldump
+mysqldump -h your-rds-endpoint -u admin -p --ssl Mentore > mentore_backup.sql
+Enter password:
+shree123
+
+Check Backup File
+ls
+You will see:
+mentore_backup.sql
+
+Final Result
+RDS Database Created ✅
+EC2 Connected to RDS ✅
+Table Created ✅
+Data Inserted ✅
+Backup Taken in EC2 ✅
+Migration Successful ✅
+
+Project-2 migrated MySQL database from EC2 instance to AWS RDS using mysyldump backup and restore process.
+Project-3 configured MySQL database on ec2, created backups using mysqldump, and securely uploaded backup file to Amazon s3 using AWS CLI
+
+____________________________________________________________________________________
+🌐 Amazon Route 53
+📌 Definition
+Amazon Route 53 is a highly available, scalable, and fully managed DNS (Domain Name System) web service provided by AWS. It is used for domain registration, DNS management, traffic routing, and health checking.
+
+💡 Simple Meaning
+When a user types a website name like:
+🌍 www.example.com
+Route 53 converts the human-friendly domain name into a machine-readable IP address and sends the user to the correct server.
+Example:
+➡️ www.example.com → 192.168.1.1
+
+🌐 What is DNS?
+DNS (Domain Name System) is the internet service that translates easy-to-remember domain names like:
+🌍 www.example.com
+into machine-readable IP addresses like:
+➡️ 192.168.1.1
+So users don’t need to remember numeric IP addresses.
+
+🔢 Why is it called Route 53?
+The number 53 is the standard port number used by DNS services.
+
+🌍 Is Route 53 Global or Regional?
+✅ Amazon Route 53 is a Global Service
+Meaning:
+🔹 It is not limited to one AWS Region like EC2 or RDS.
+🔹 It can route traffic to resources in any AWS Region worldwide.
+⸻
+🎯 Main Uses of Route 53
+1️⃣ Domain Registration
+2️⃣ DNS Management
+3️⃣ Traffic Routing
+4️⃣ Health Checks
+5️⃣ High Availability / Disaster Recovery
+⸻
+——————————————————————
+1️⃣ Domain Registration
+You can buy and register domain names directly from AWS.
+Example:
+🌍 mycompany.com
+🌍 myshop.in
+🌍 mysite.net
+
+2️⃣ DNS Management
+You can create DNS records and connect domains to AWS resources.
+Example:
+myapp.com → EC2 Public IP
+
+3️⃣ Traffic Routing
+You can decide where user traffic should go.
+Example:
+India users → Mumbai server
+USA users → Virginia server
+
+4️⃣ Health Checks
+Check whether the server or website is healthy.
+If unhealthy, traffic can move to the backup server.
+
+5️⃣ High Availability
+If one server fails, another server can serve traffic.
+—————————————————————
+6️⃣ Disaster Recovery
+Backup server automatically used during failure.
+—————————————————————
+
+📁 Main Record Types in Route 53
+
+1️⃣ NS Record
+Used for Name Server changes and DNS delegation
+
+2️⃣ SOA Record
+Contains domain authority information. Mostly auto-managed by DNS providers.
+
+3️⃣ A Record
+Used to point a domain name to an IPv4 address
+Example:
+➡️ example.com → 192.168.1.1
+
+4️⃣ AAAA Record
+Used to point a domain name to an IPv6 address
+
+5️⃣ CNAME Record
+Used to point one domain name to another domain name
+Example:
+➡️ www.example.com → example.com
+
+❤️ Route 53 Health Check
+Used to monitor whether a website, server, or application is healthy or down.
+💡 Simple Meaning:
+Route 53 sends requests at regular intervals to check whether the service is working properly.
+🎯 Use Case:
+If the main server goes down, Route 53 automatically redirects traffic to a backup server.
+
+🎤 Interview Short Answer
+Amazon Route 53 is a global AWS DNS service used for domain registration, DNS management, traffic routing, and health checks. It routes users to AWS resources like EC2, Load Balancer, CloudFront, and S3 using multiple routing policies.
+⸻
+⚡ One Line Answer
+Route 53 converts domain names into IP addresses and routes users to the correct server.
+____________________________________________________________________________
+🌐 AWS SNS (Amazon Simple Notification Service)
+AWS SNS stands for Amazon Simple Notification Service.
+ SNS is a web service used to send messages/notifications to multiple subscribers at the same time.
+It is a fully managed pub/sub messaging service that allows you to publish messages and deliver notifications to multiple subscribers simultaneously.
+It is a regional service.
+📌 What is Pub/Sub?
+ 📤 Publisher = The one who sends the message.
+ 📥 Subscriber = The one who receives the message.
+📝 Example:
+ Your application publishes a message, and users receive it through Email / SMS / Lambda / SQS.
+⚙️ What is Fully Managed?
+AWS manages the servers automatically.
+ You do not need to worry about setup, maintenance, or scaling.
+🌍 What is Regional Service?
+SNS is created in a specific AWS Region.
+📝 Example:
+ Mumbai Region, Ohio Region.
+🔔 Why do we use SNS?
+1️⃣ For Instant Notifications
+ It can send Email, SMS, or alerts immediately.
+2️⃣ For One-to-Many Messaging
+ A single message can be sent to multiple subscribers at the same time.
+3️⃣ For Automation
+ There is no need to send messages manually.
+4️⃣ For AWS Integration
+ It easily works with AWS services like CloudWatch, Lambda, and S3.
+5️⃣ For Scalability and Reliability
+ It works smoothly and efficiently even with many users.
+📌 Example:
+If the server goes down:
+📧 Admin gets an Email
+ 📱 Team gets an SMS
+ ⚡ Lambda gets triggered
+🎯 Short Answer:
+SNS is used to send automatic notifications to multiple users/services quickly and reliably.
+
+_________________________________________________________________________
+
+AWS Lambda
+⚡ What is AWS Lambda Service?
+AWS Lambda is a serverless computing service that allows developers to run code without managing servers.
+It is a Function as a Service (FaaS) that automatically manages compute resources based on events.
+This service allows you to run code without managing servers.
+💡 Simple Meaning:
+You only need to upload your code, and AWS manages the server setup, maintenance, and scaling.
+📌 How it Works:
+• Developers upload code to Lambda.
+ • Lambda automatically manages the compute resources needed to run the code.
+📌 Benefits:
+ • Developers can focus on writing code instead of managing servers.
+ • Developers can run code for any type of application or backend service.
+ • Developers only pay for the computer time they use.
+📌 What You Can Do with Lambda:
+• Write Lambda functions in languages like Python, Node.js, Go, and Java.
+ • Use serverless and container tools to build, test, and deploy functions.
+ • Include Lambda layers in functions to add additional code like libraries.
+🌍 Regional Service
+Lambda is created in a specific AWS Region.
+Example:
+ Mumbai Region, Ohio Region.
+⚡ Function means what?
+A Function is a block of code that performs a specific task when called or triggered.
+⚡ AWS Lambda Creation Options
+1️⃣ Author from Scratch
+Create a new Lambda function from zero.
+ You choose a name, runtime, and write your own code.
+2️⃣ Use a Blueprint
+Create a function using a ready-made template.
+ AWS gives sample code for quick setup.
+3️⃣ Container Image
+Create a Lambda function using a Docker container image.
+ Best for large apps with many libraries.
+🎯 Short Difference:
+ • Scratch = Build your own function
+ • Blueprint = Use template
+ • Container Image = Use Docker image
+________________________________________________________________________
+
+ AWS SQS (Simple Queue Service)
+⚡ What is AWS SQS Service?
+AWS SQS (Simple Queue Service) is a fully managed message queuing service used to send, store, and receive messages between applications.
+💡 Simple Meaning:
+ It works like a queue (line) where messages wait until another service processes them.
+📌 How it Works:
+ • One application sends a message to the SQS queue.
+ • The message stays safely in the queue.
+ • Another application reads and processes the message.
+ • After processing, the message is deleted.
+📌 Types of Queues:
+ 1️⃣ Standard Queue – High throughput, best-effort order.
+ 2️⃣ FIFO Queue – First In First Out, exact order delivery.
+🌍 Regional Service
+ SQS is created in a specific AWS Region.
+📌 AWS SQS Queue Configuration (Short)
+1️⃣ Visibility Timeout
+After a message is received, it becomes hidden for some time.
+➡️ If processing fails, it appears again.
+2️⃣ Delivery Delay
+Time taken for a message to become visible after sending.
+3️⃣ Receive Message Wait Time
+How long a consumer waits to receive a message.
+➡️ Helps reduce empty requests.
+4️⃣ Message Retention Period
+How long a message stays in the queue.
+5️⃣ Maximum Message Size
+Maximum size allowed for a single message.
+
+🎯 Short Answer:
+ AWS SQS is a queue service used to store and deliver messages between applications securely and reliably.
+
+
+________________________________________________________________________
+
+🌐Amazon Elastic File System (EFS) TCP port 2049 
+📁 Amazon Elastic File System (EFS) is a cloud-based file storage service that allows users to share files across multiple instances in Amazon Web Services (AWS).
+📈 EFS is designed to scale on demand and can be used with AWS services and on-premises resources.
+
+🔹 ✨ Features:
+⚙️ Serverless: EFS is serverless, meaning users don’t need to manage storage capacity or performance.
+
+
+📈 Scalable: EFS can scale to petabytes on demand without disrupting applications.
+
+
+🔗 Shared access: EFS is designed for shared access across multiple instances.
+
+
+🗂️ Storage classes: EFS has storage classes for different access patterns, such as EFS Standard and EFS Infrequent Access (IA).
+
+
+
+🔹 💼 Use Cases:
+☁️ EFS can be used to store data for applications and workloads that run in the AWS public cloud.
+
+
+🔌 EFS can be used to provide NFS (Network File System) capabilities to users running workloads on the Amazon cloud.
+
+
+
+🌐 ⚖️ AWS Storage Comparison
+
+1️⃣ 📁  Amazon Elastic File System (EFS)
+👉 Type: 📂 File Storage
+🔗 Multiple EC2 instances can access it at the same time
+
+
+📡 Shared file system (NFS based)
+
+
+📈 Auto scalable
+
+
+🌍 Multi-AZ (high availability)
+
+
+📌 Use:
+🌐 Web servers (shared files)
+
+
+🧩 WordPress / application data
+
+
+🔁 When multiple servers need the same data
+
+
+
+2️⃣ 💽  Amazon Elastic Block Store (EBS)
+👉 Type: 💾 Block Storage
+🖥️ Attached to a single EC2 instance
+
+
+💿 Works like a hard disk (SSD)
+
+
+⚡ High performance (low latency)
+
+
+📍 AZ-specific
+
+
+📌 Use:
+🖥️ Operating system (OS)
+
+
+🗄️ Databases
+
+
+🚀 Applications needing fast storage
+
+
+
+3️⃣ 🪣  Amazon S3
+👉 Type: 🧱 Object Storage
+📦 Data stored as objects (files + metadata)
+
+
+🌐 Accessible over the internet (HTTP/HTTPS)
+
+
+♾️ Unlimited storage
+
+
+🔒 Highly durable
+
+
+📌 Use:
+💾 Backup
+
+
+🖼️ Images, videos
+
+
+🌍 Static website hosting
+
+
+
+🔥 🎯 Quick Revision Trick
+📁 EFS = Share files (multiple servers)
+
+
+💽 EBS = Hard disk (one server)
+
+
+🪣 S3 = Cloud storage (access from anywhere)
+🎯 Closing Line
+👉 “So basically, EFS is used when we want a scalable and shared file system in AWS.”
+_________________________________________________________________________
+
+🌐 Amazon CloudFront (AWS CloudFront)
+Amazon CloudFront is a Content Delivery Network (CDN) service provided by Amazon Web Services.
+
+📌 Simple explanation:
+CloudFront is used to deliver content such as websites, images, videos, and APIs to users quickly (fast).
+
+🌍 How it works:
+Your main server (Origin) is located in one place (e.g., Amazon S3, EC2)
+
+
+CloudFront has edge locations all around the world
+
+
+When a user makes a request:
+
+
+The content is delivered from the nearest edge location
+
+
+This reduces latency and increases speed
+
+
+
+⚡ Example:
+You are in Pune and the website is hosted in the US
+👉 Without CloudFront → Data comes from the US (slow)
+👉 With CloudFront → Data comes from the nearest edge location (fast)
+
+🔑 Key Features:
+🚀 Fast content delivery
+
+
+🌐 Global network (edge locations)
+
+
+🔒 Security (HTTPS, DDoS protection)
+
+
+📦 Caching (stores data to make repeat requests faster)
+
+
+
+🧠 Short Definition (for students):
+Amazon CloudFront is a CDN service that delivers content to users with low latency and high speed using a global network of edge locations.
+________________________________________
